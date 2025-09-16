@@ -1,0 +1,4 @@
+instance,status,obj,num_nodes,num_sols,solving_time
+instance_1.lp,2,234.0,300.0,10,1.4162499904632568
+instance_3.lp,2,295.0,2055.0,10,6.05091404914856
+instance_2.lp,2,209.0,108.0,9,0.5960588455200195

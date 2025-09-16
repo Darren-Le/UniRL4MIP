@@ -1,0 +1,919 @@
+Log file created or opened successfully.
+[2025-08-21 15:15:04.176691] Worker started for episode 0
+[2025-08-21 15:15:04.176810] Processing instance cauctions
+[2025-08-21 15:15:04.177196] Testing instance: cauctions
+[2025-08-21 15:15:04.177263] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:15:04.177311] start_run: 13246003.829353316
+[2025-08-21 15:15:04.177353] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:16:48.329760] Worker started for episode 0
+[2025-08-21 15:16:48.329878] Processing instance cauctions
+[2025-08-21 15:16:48.330226] Testing instance: cauctions
+[2025-08-21 15:16:48.330284] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:16:48.330323] start_run: 13246107.9823841
+[2025-08-21 15:16:48.330354] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:17:18.705757] Worker started for episode 0
+[2025-08-21 15:17:18.705877] Processing instance cauctions
+[2025-08-21 15:17:18.706231] Testing instance: cauctions
+[2025-08-21 15:17:18.706293] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:17:18.706332] start_run: 13246138.35838836
+[2025-08-21 15:17:18.706364] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:18:08.648969] Worker started for episode 0
+[2025-08-21 15:18:08.649078] Processing instance cauctions
+[2025-08-21 15:18:08.649398] Testing instance: cauctions
+[2025-08-21 15:18:08.649453] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:18:08.649493] start_run: 13246188.30155614
+[2025-08-21 15:18:08.649525] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:19:02.883930] Worker started for episode 0
+[2025-08-21 15:19:02.884054] Processing instance cauctions
+[2025-08-21 15:19:02.884384] Testing instance: cauctions
+[2025-08-21 15:19:02.884447] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:19:02.884487] start_run: 13246242.536542237
+[2025-08-21 15:19:02.884521] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:20:50.200472] Worker started for episode 0
+[2025-08-21 15:20:50.200577] Processing instance cauctions
+[2025-08-21 15:20:50.200914] Testing instance: cauctions
+[2025-08-21 15:20:50.200971] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:20:50.201010] start_run: 13246349.853072224
+[2025-08-21 15:20:50.201041] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:23:10.539850] Worker started for episode 0
+[2025-08-21 15:23:10.539982] Processing instance cauctions
+[2025-08-21 15:23:10.540344] Testing instance: cauctions
+[2025-08-21 15:23:10.540411] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:23:10.540451] start_run: 13246490.192500932
+[2025-08-21 15:23:10.540483] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:23:23.878065] Worker started for episode 0
+[2025-08-21 15:23:23.878197] Processing instance cauctions
+[2025-08-21 15:23:23.878532] Testing instance: cauctions
+[2025-08-21 15:23:23.878591] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:23:23.878631] start_run: 13246503.53068832
+[2025-08-21 15:23:23.878663] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:25:46.923269] Worker started for episode 0
+[2025-08-21 15:25:46.923394] Processing instance cauctions
+[2025-08-21 15:25:46.923731] Testing instance: cauctions
+[2025-08-21 15:25:46.923809] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:25:46.923852] start_run: 13246646.575888863
+[2025-08-21 15:25:46.923889] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:27:54.339498] Worker started for episode 0
+[2025-08-21 15:27:54.339605] Processing instance cauctions
+[2025-08-21 15:27:54.339932] Testing instance: cauctions
+[2025-08-21 15:27:54.339989] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/cauctions
+[2025-08-21 15:27:54.340038] start_run: 13246773.992089996
+[2025-08-21 15:27:54.340071] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:31:04.472562] Worker started for episode 0
+[2025-08-21 15:31:04.472700] Processing instance small_test
+[2025-08-21 15:31:04.473126] Testing instance: small_test
+[2025-08-21 15:31:04.473199] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/setcover/small_test
+[2025-08-21 15:31:04.473253] start_run: 13246964.125283387
+[2025-08-21 15:31:04.473298] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:34:11.752346] Worker started for episode 0
+[2025-08-21 15:34:11.752482] Processing instance small_test
+[2025-08-21 15:34:11.752870] Testing instance: small_test
+[2025-08-21 15:34:11.752941] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/setcover/small_test
+[2025-08-21 15:34:11.752988] start_run: 13247151.405027028
+[2025-08-21 15:34:11.753025] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 15:36:33.950394] Worker started for episode 0
+[2025-08-21 15:36:33.950525] Processing instance instance_1.pickle
+[2025-08-21 15:36:33.950861] Testing instance: instance_1.pickle
+[2025-08-21 15:36:33.950917] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/setcover/small_test/instance_1.pickle
+[2025-08-21 15:36:33.950956] start_run: 13247293.603018103
+[2025-08-21 15:36:33.950988] seed: 2357136044
+[2025-08-21 15:36:34.306390] Checkpoint /workspace/models/lns_GBDT/setcover/GNN_setcover.pkl loaded successfully.
+[2025-08-21 15:36:36.577412] Problem instance_1.pickle: start_time_points: 2.626347303390503
+Log file created or opened successfully.
+[2025-08-21 15:36:59.628042] Worker started for episode 0
+[2025-08-21 15:36:59.628171] Processing instance instance_1.pickle
+[2025-08-21 15:36:59.628544] Testing instance: instance_1.pickle
+[2025-08-21 15:36:59.628603] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/setcover/small_test/instance_1.pickle
+[2025-08-21 15:36:59.628642] start_run: 13247319.280702444
+[2025-08-21 15:36:59.628674] seed: 2357136044
+[2025-08-21 15:37:00.012299] Checkpoint /workspace/models/lns_GBDT/setcover/GNN_setcover.pkl loaded successfully.
+[2025-08-21 15:37:02.425741] Problem instance_1.pickle: start_time_points: 2.796985626220703
+[2025-08-21 15:37:02.425964] Problem instance_1.pickle: start_primal_bounds: 5161.746997016815
+[2025-08-21 15:37:02.426011] Start LNS iteration ...
+[2025-08-21 15:37:02.426050] Solving time limit: 360
+[2025-08-21 15:37:02.426088] Problem instance_1.pickle: start solve step: 1
+Log file created or opened successfully.
+[2025-08-21 15:37:49.714401] Worker started for episode 0
+[2025-08-21 15:37:49.714506] Processing instance instance_1.pickle
+[2025-08-21 15:37:49.714833] Testing instance: instance_1.pickle
+[2025-08-21 15:37:49.714891] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/setcover/small_test/instance_1.pickle
+[2025-08-21 15:37:49.714930] start_run: 13247369.366990836
+[2025-08-21 15:37:49.714961] seed: 2357136044
+[2025-08-21 15:37:50.083469] Checkpoint /workspace/models/lns_GBDT/setcover/GNN_setcover.pkl loaded successfully.
+[2025-08-21 15:37:52.446847] Problem instance_1.pickle: start_time_points: 2.731806993484497
+[2025-08-21 15:37:52.447069] Problem instance_1.pickle: start_primal_bounds: 5159.966873982728
+[2025-08-21 15:37:52.447111] Start LNS iteration ...
+[2025-08-21 15:37:52.447145] Solving time limit: 360
+[2025-08-21 15:37:52.447180] Problem instance_1.pickle: start solve step: 1
+[2025-08-21 15:37:53.225399] Problem instance_1.pickle: Finished LNS step 1: obj_val = 4721.801396016664 in iteration time 0.7782070636749268
+[2025-08-21 15:37:53.225551] Problem instance_1.pickle: start solve step: 2
+[2025-08-21 15:37:54.075197] Problem instance_1.pickle: Finished LNS step 2: obj_val = 4636.702297861544 in iteration time 0.8496339321136475
+[2025-08-21 15:37:54.075372] Problem instance_1.pickle: start solve step: 3
+[2025-08-21 15:37:54.916557] Problem instance_1.pickle: Finished LNS step 3: obj_val = 4621.701838790406 in iteration time 0.8411731719970703
+[2025-08-21 15:37:54.916736] Problem instance_1.pickle: start solve step: 4
+[2025-08-21 15:37:55.934876] Problem instance_1.pickle: Finished LNS step 4: obj_val = 4618.887539615022 in iteration time 1.0181076526641846
+[2025-08-21 15:37:55.935061] Problem instance_1.pickle: start solve step: 5
+[2025-08-21 15:37:56.779079] Problem instance_1.pickle: Finished LNS step 5: obj_val = 4618.887539615022 in iteration time 0.8440065383911133
+[2025-08-21 15:37:56.779235] Problem instance_1.pickle: start solve step: 6
+[2025-08-21 15:37:57.610298] Problem instance_1.pickle: Finished LNS step 6: obj_val = 4618.887539615022 in iteration time 0.8310520648956299
+[2025-08-21 15:37:57.610467] Problem instance_1.pickle: start solve step: 7
+[2025-08-21 15:37:58.639925] Problem instance_1.pickle: Finished LNS step 7: obj_val = 4618.887539615022 in iteration time 1.0294468402862549
+[2025-08-21 15:37:58.640094] Problem instance_1.pickle: start solve step: 8
+[2025-08-21 15:37:59.476212] Problem instance_1.pickle: Finished LNS step 8: obj_val = 4618.887539615022 in iteration time 0.8360927104949951
+[2025-08-21 15:37:59.476378] Problem instance_1.pickle: start solve step: 9
+[2025-08-21 15:38:00.311158] Problem instance_1.pickle: Finished LNS step 9: obj_val = 4618.887539615022 in iteration time 0.8347682952880859
+[2025-08-21 15:38:00.311314] Problem instance_1.pickle: start solve step: 10
+[2025-08-21 15:38:01.346689] Problem instance_1.pickle: Finished LNS step 10: obj_val = 4618.887539615022 in iteration time 1.0353481769561768
+[2025-08-21 15:38:01.346830] Problem instance_1.pickle: start solve step: 11
+[2025-08-21 15:38:02.175199] Problem instance_1.pickle: Finished LNS step 11: obj_val = 4618.887539615022 in iteration time 0.8283567428588867
+[2025-08-21 15:38:02.175374] Problem instance_1.pickle: start solve step: 12
+[2025-08-21 15:38:03.017768] Problem instance_1.pickle: Finished LNS step 12: obj_val = 4618.887539615022 in iteration time 0.8423213958740234
+[2025-08-21 15:38:03.018042] Problem instance_1.pickle: start solve step: 13
+[2025-08-21 15:38:04.041546] Problem instance_1.pickle: Finished LNS step 13: obj_val = 4618.887539615022 in iteration time 1.0234932899475098
+[2025-08-21 15:38:04.041722] Problem instance_1.pickle: start solve step: 14
+[2025-08-21 15:38:04.878000] Problem instance_1.pickle: Finished LNS step 14: obj_val = 4618.887539615022 in iteration time 0.8362665176391602
+[2025-08-21 15:38:04.878147] Problem instance_1.pickle: start solve step: 15
+[2025-08-21 15:38:05.707545] Problem instance_1.pickle: Finished LNS step 15: obj_val = 4618.887539615022 in iteration time 0.8293864727020264
+[2025-08-21 15:38:05.707711] Problem instance_1.pickle: start solve step: 16
+[2025-08-21 15:38:06.742747] Problem instance_1.pickle: Finished LNS step 16: obj_val = 4618.887539615022 in iteration time 1.035024642944336
+[2025-08-21 15:38:06.742906] Problem instance_1.pickle: start solve step: 17
+[2025-08-21 15:38:07.592391] Problem instance_1.pickle: Finished LNS step 17: obj_val = 4618.887539615022 in iteration time 0.8494622707366943
+[2025-08-21 15:38:07.592558] Problem instance_1.pickle: start solve step: 18
+[2025-08-21 15:38:08.435877] Problem instance_1.pickle: Finished LNS step 18: obj_val = 4618.887539615022 in iteration time 0.8433051109313965
+[2025-08-21 15:38:08.436033] Problem instance_1.pickle: start solve step: 19
+[2025-08-21 15:38:09.481101] Problem instance_1.pickle: Finished LNS step 19: obj_val = 4618.887539615022 in iteration time 1.0450570583343506
+[2025-08-21 15:38:09.481253] Problem instance_1.pickle: start solve step: 20
+[2025-08-21 15:38:10.314276] Problem instance_1.pickle: Finished LNS step 20: obj_val = 4618.887539615022 in iteration time 0.8330111503601074
+[2025-08-21 15:38:10.314453] Problem instance_1.pickle: start solve step: 21
+[2025-08-21 15:38:11.165711] Problem instance_1.pickle: Finished LNS step 21: obj_val = 4618.887539615022 in iteration time 0.8512473106384277
+[2025-08-21 15:38:11.165864] Problem instance_1.pickle: start solve step: 22
+[2025-08-21 15:38:12.171491] Problem instance_1.pickle: Finished LNS step 22: obj_val = 4618.887539615022 in iteration time 1.005615472793579
+[2025-08-21 15:38:12.171658] Problem instance_1.pickle: start solve step: 23
+Log file created or opened successfully.
+[2025-08-21 15:39:42.982737] Worker started for episode 0
+[2025-08-21 15:39:42.982863] Processing instance instance_1.pickle
+[2025-08-21 15:39:42.983188] Testing instance: instance_1.pickle
+[2025-08-21 15:39:42.983250] Instance path: /workspace/data/instances/lns_GBDT/pickle_data/setcover/small_test/instance_1.pickle
+[2025-08-21 15:39:42.983291] start_run: 13247482.635345906
+[2025-08-21 15:39:42.983322] seed: 2357136044
+[2025-08-21 15:39:43.335858] Checkpoint /workspace/models/lns_GBDT/setcover/GNN_setcover.pkl loaded successfully.
+[2025-08-21 15:39:45.642145] Problem instance_1.pickle: start_time_points: 2.658745288848877
+[2025-08-21 15:39:45.642375] Problem instance_1.pickle: start_primal_bounds: 5194.6199713718315
+[2025-08-21 15:39:45.642420] Start LNS iteration ...
+[2025-08-21 15:39:45.642455] Solving time limit: 360
+[2025-08-21 15:39:45.642490] Problem instance_1.pickle: start solve step: 1
+[2025-08-21 15:39:46.434853] Problem instance_1.pickle: Finished LNS step 1: obj_val = 4757.762440293454 in iteration time 0.7923519611358643
+[2025-08-21 15:39:46.435028] Problem instance_1.pickle: start solve step: 2
+[2025-08-21 15:39:47.280625] Problem instance_1.pickle: Finished LNS step 2: obj_val = 4657.300188942888 in iteration time 0.8455853462219238
+[2025-08-21 15:39:47.280795] Problem instance_1.pickle: start solve step: 3
+[2025-08-21 15:39:48.138667] Problem instance_1.pickle: Finished LNS step 3: obj_val = 4640.394489481333 in iteration time 0.8578603267669678
+[2025-08-21 15:39:48.138818] Problem instance_1.pickle: start solve step: 4
+[2025-08-21 15:39:49.165639] Problem instance_1.pickle: Finished LNS step 4: obj_val = 4639.468621906013 in iteration time 1.0268104076385498
+[2025-08-21 15:39:49.165806] Problem instance_1.pickle: start solve step: 5
+[2025-08-21 15:39:50.016830] Problem instance_1.pickle: Finished LNS step 5: obj_val = 4638.153772843135 in iteration time 0.8510119915008545
+[2025-08-21 15:39:50.016995] Problem instance_1.pickle: start solve step: 6
+[2025-08-21 15:39:50.861401] Problem instance_1.pickle: Finished LNS step 6: obj_val = 4638.153772843135 in iteration time 0.8443944454193115
+[2025-08-21 15:39:50.861595] Problem instance_1.pickle: start solve step: 7
+[2025-08-21 15:39:51.895057] Problem instance_1.pickle: Finished LNS step 7: obj_val = 4638.153772843135 in iteration time 1.0334506034851074
+[2025-08-21 15:39:51.895234] Problem instance_1.pickle: start solve step: 8
+[2025-08-21 15:39:52.739940] Problem instance_1.pickle: Finished LNS step 8: obj_val = 4638.153772843135 in iteration time 0.8446953296661377
+[2025-08-21 15:39:52.740112] Problem instance_1.pickle: start solve step: 9
+[2025-08-21 15:39:53.572957] Problem instance_1.pickle: Finished LNS step 9: obj_val = 4638.153772843135 in iteration time 0.8328332901000977
+[2025-08-21 15:39:53.573110] Problem instance_1.pickle: start solve step: 10
+[2025-08-21 15:39:54.602351] Problem instance_1.pickle: Finished LNS step 10: obj_val = 4638.153772843135 in iteration time 1.0292301177978516
+[2025-08-21 15:39:54.602497] Problem instance_1.pickle: start solve step: 11
+[2025-08-21 15:39:55.437111] Problem instance_1.pickle: Finished LNS step 11: obj_val = 4638.153772843135 in iteration time 0.8346035480499268
+[2025-08-21 15:39:55.437277] Problem instance_1.pickle: start solve step: 12
+[2025-08-21 15:39:56.286765] Problem instance_1.pickle: Finished LNS step 12: obj_val = 4638.153772843135 in iteration time 0.8494343757629395
+[2025-08-21 15:39:56.287044] Problem instance_1.pickle: start solve step: 13
+[2025-08-21 15:39:57.322833] Problem instance_1.pickle: Finished LNS step 13: obj_val = 4638.153772843135 in iteration time 1.0357770919799805
+[2025-08-21 15:39:57.323031] Problem instance_1.pickle: start solve step: 14
+[2025-08-21 15:39:58.164235] Problem instance_1.pickle: Finished LNS step 14: obj_val = 4638.153772843135 in iteration time 0.8411917686462402
+[2025-08-21 15:39:58.164410] Problem instance_1.pickle: start solve step: 15
+[2025-08-21 15:39:59.001974] Problem instance_1.pickle: Finished LNS step 15: obj_val = 4638.153772843135 in iteration time 0.8375532627105713
+[2025-08-21 15:39:59.002126] Problem instance_1.pickle: start solve step: 16
+[2025-08-21 15:40:00.062587] Problem instance_1.pickle: Finished LNS step 16: obj_val = 4638.153772843135 in iteration time 1.0604512691497803
+[2025-08-21 15:40:00.062745] Problem instance_1.pickle: start solve step: 17
+[2025-08-21 15:40:00.921268] Problem instance_1.pickle: Finished LNS step 17: obj_val = 4638.153772843135 in iteration time 0.858501672744751
+[2025-08-21 15:40:00.921450] Problem instance_1.pickle: start solve step: 18
+[2025-08-21 15:40:01.770759] Problem instance_1.pickle: Finished LNS step 18: obj_val = 4638.153772843135 in iteration time 0.8492977619171143
+[2025-08-21 15:40:01.770909] Problem instance_1.pickle: start solve step: 19
+[2025-08-21 15:40:02.823093] Problem instance_1.pickle: Finished LNS step 19: obj_val = 4638.153772843135 in iteration time 1.0521736145019531
+[2025-08-21 15:40:02.823256] Problem instance_1.pickle: start solve step: 20
+[2025-08-21 15:40:03.661930] Problem instance_1.pickle: Finished LNS step 20: obj_val = 4638.153772843135 in iteration time 0.8386635780334473
+[2025-08-21 15:40:03.662090] Problem instance_1.pickle: start solve step: 21
+[2025-08-21 15:40:04.506498] Problem instance_1.pickle: Finished LNS step 21: obj_val = 4638.153772843135 in iteration time 0.844397783279419
+[2025-08-21 15:40:04.506667] Problem instance_1.pickle: start solve step: 22
+[2025-08-21 15:40:05.526011] Problem instance_1.pickle: Finished LNS step 22: obj_val = 4638.153772843135 in iteration time 1.0193352699279785
+[2025-08-21 15:40:05.526176] Problem instance_1.pickle: start solve step: 23
+[2025-08-21 15:40:06.378724] Problem instance_1.pickle: Finished LNS step 23: obj_val = 4638.153772843135 in iteration time 0.8525362014770508
+[2025-08-21 15:40:06.378886] Problem instance_1.pickle: start solve step: 24
+[2025-08-21 15:40:07.234234] Problem instance_1.pickle: Finished LNS step 24: obj_val = 4638.153772843135 in iteration time 0.855337381362915
+[2025-08-21 15:40:07.234389] Problem instance_1.pickle: start solve step: 25
+[2025-08-21 15:40:08.263029] Problem instance_1.pickle: Finished LNS step 25: obj_val = 4638.153772843135 in iteration time 1.028630018234253
+[2025-08-21 15:40:08.263193] Problem instance_1.pickle: start solve step: 26
+[2025-08-21 15:40:09.120864] Problem instance_1.pickle: Finished LNS step 26: obj_val = 4638.153772843135 in iteration time 0.8576602935791016
+[2025-08-21 15:40:09.121029] Problem instance_1.pickle: start solve step: 27
+[2025-08-21 15:40:09.959184] Problem instance_1.pickle: Finished LNS step 27: obj_val = 4638.153772843135 in iteration time 0.8381307125091553
+[2025-08-21 15:40:09.959385] Problem instance_1.pickle: start solve step: 28
+[2025-08-21 15:40:11.004313] Problem instance_1.pickle: Finished LNS step 28: obj_val = 4638.153772843135 in iteration time 1.0449190139770508
+[2025-08-21 15:40:11.004471] Problem instance_1.pickle: start solve step: 29
+[2025-08-21 15:40:11.860351] Problem instance_1.pickle: Finished LNS step 29: obj_val = 4638.153772843135 in iteration time 0.8558666706085205
+[2025-08-21 15:40:11.860530] Problem instance_1.pickle: start solve step: 30
+[2025-08-21 15:40:12.708817] Problem instance_1.pickle: Finished LNS step 30: obj_val = 4638.153772843135 in iteration time 0.8482756614685059
+[2025-08-21 15:40:12.708962] Problem instance_1.pickle: start solve step: 31
+[2025-08-21 15:40:13.773481] Problem instance_1.pickle: Finished LNS step 31: obj_val = 4638.153772843135 in iteration time 1.0645081996917725
+[2025-08-21 15:40:13.773647] Problem instance_1.pickle: start solve step: 32
+[2025-08-21 15:40:14.610316] Problem instance_1.pickle: Finished LNS step 32: obj_val = 4638.153772843135 in iteration time 0.8366577625274658
+[2025-08-21 15:40:14.610472] Problem instance_1.pickle: start solve step: 33
+[2025-08-21 15:40:15.462828] Problem instance_1.pickle: Finished LNS step 33: obj_val = 4638.153772843135 in iteration time 0.8523199558258057
+[2025-08-21 15:40:15.463002] Problem instance_1.pickle: start solve step: 34
+[2025-08-21 15:40:16.316239] Problem instance_1.pickle: Finished LNS step 34: obj_val = 4638.153772843135 in iteration time 0.8532247543334961
+[2025-08-21 15:40:16.316421] Problem instance_1.pickle: start solve step: 35
+[2025-08-21 15:40:17.393080] Problem instance_1.pickle: Finished LNS step 35: obj_val = 4638.153772843135 in iteration time 1.076648473739624
+[2025-08-21 15:40:17.393224] Problem instance_1.pickle: start solve step: 36
+[2025-08-21 15:40:18.237803] Problem instance_1.pickle: Finished LNS step 36: obj_val = 4638.153772843135 in iteration time 0.844566822052002
+[2025-08-21 15:40:18.237959] Problem instance_1.pickle: start solve step: 37
+[2025-08-21 15:40:19.085332] Problem instance_1.pickle: Finished LNS step 37: obj_val = 4638.153772843135 in iteration time 0.8473629951477051
+[2025-08-21 15:40:19.085529] Problem instance_1.pickle: start solve step: 38
+[2025-08-21 15:40:20.096480] Problem instance_1.pickle: Finished LNS step 38: obj_val = 4638.153772843135 in iteration time 1.0109400749206543
+[2025-08-21 15:40:20.096645] Problem instance_1.pickle: start solve step: 39
+[2025-08-21 15:40:20.937304] Problem instance_1.pickle: Finished LNS step 39: obj_val = 4638.153772843135 in iteration time 0.8406481742858887
+[2025-08-21 15:40:20.937459] Problem instance_1.pickle: start solve step: 40
+[2025-08-21 15:40:21.972637] Problem instance_1.pickle: Finished LNS step 40: obj_val = 4638.153772843135 in iteration time 1.0351617336273193
+[2025-08-21 15:40:21.972788] Problem instance_1.pickle: start solve step: 41
+[2025-08-21 15:40:22.817549] Problem instance_1.pickle: Finished LNS step 41: obj_val = 4638.153772843135 in iteration time 0.8447508811950684
+[2025-08-21 15:40:22.817714] Problem instance_1.pickle: start solve step: 42
+[2025-08-21 15:40:23.674438] Problem instance_1.pickle: Finished LNS step 42: obj_val = 4638.153772843135 in iteration time 0.8567144870758057
+[2025-08-21 15:40:23.674600] Problem instance_1.pickle: start solve step: 43
+[2025-08-21 15:40:24.517503] Problem instance_1.pickle: Finished LNS step 43: obj_val = 4638.153772843135 in iteration time 0.8428921699523926
+[2025-08-21 15:40:24.517650] Problem instance_1.pickle: start solve step: 44
+[2025-08-21 15:40:25.562962] Problem instance_1.pickle: Finished LNS step 44: obj_val = 4638.153772843135 in iteration time 1.045301914215088
+[2025-08-21 15:40:25.563133] Problem instance_1.pickle: start solve step: 45
+[2025-08-21 15:40:26.418036] Problem instance_1.pickle: Finished LNS step 45: obj_val = 4638.153772843135 in iteration time 0.8548927307128906
+[2025-08-21 15:40:26.418182] Problem instance_1.pickle: start solve step: 46
+[2025-08-21 15:40:27.452367] Problem instance_1.pickle: Finished LNS step 46: obj_val = 4638.153772843135 in iteration time 1.0341598987579346
+[2025-08-21 15:40:27.452549] Problem instance_1.pickle: start solve step: 47
+[2025-08-21 15:40:28.290278] Problem instance_1.pickle: Finished LNS step 47: obj_val = 4638.153772843135 in iteration time 0.8377180099487305
+[2025-08-21 15:40:28.290440] Problem instance_1.pickle: start solve step: 48
+[2025-08-21 15:40:29.125299] Problem instance_1.pickle: Finished LNS step 48: obj_val = 4638.153772843135 in iteration time 0.8348464965820312
+[2025-08-21 15:40:29.125494] Problem instance_1.pickle: start solve step: 49
+[2025-08-21 15:40:30.193039] Problem instance_1.pickle: Finished LNS step 49: obj_val = 4638.153772843135 in iteration time 1.0675337314605713
+[2025-08-21 15:40:30.193204] Problem instance_1.pickle: start solve step: 50
+[2025-08-21 15:40:31.034112] Problem instance_1.pickle: Finished LNS step 50: obj_val = 4638.153772843135 in iteration time 0.8408942222595215
+[2025-08-21 15:40:31.034298] Problem instance_1.pickle: start solve step: 51
+[2025-08-21 15:40:31.903409] Problem instance_1.pickle: Finished LNS step 51: obj_val = 4638.153772843135 in iteration time 0.8691003322601318
+[2025-08-21 15:40:31.903591] Problem instance_1.pickle: start solve step: 52
+[2025-08-21 15:40:32.945544] Problem instance_1.pickle: Finished LNS step 52: obj_val = 4638.153772843135 in iteration time 1.0419166088104248
+[2025-08-21 15:40:32.945700] Problem instance_1.pickle: start solve step: 53
+[2025-08-21 15:40:33.797332] Problem instance_1.pickle: Finished LNS step 53: obj_val = 4638.153772843135 in iteration time 0.8516216278076172
+[2025-08-21 15:40:33.797505] Problem instance_1.pickle: start solve step: 54
+[2025-08-21 15:40:34.634770] Problem instance_1.pickle: Finished LNS step 54: obj_val = 4638.153772843135 in iteration time 0.8372547626495361
+[2025-08-21 15:40:34.634920] Problem instance_1.pickle: start solve step: 55
+[2025-08-21 15:40:35.481607] Problem instance_1.pickle: Finished LNS step 55: obj_val = 4638.153772843135 in iteration time 0.8466751575469971
+[2025-08-21 15:40:35.481766] Problem instance_1.pickle: start solve step: 56
+[2025-08-21 15:40:36.549619] Problem instance_1.pickle: Finished LNS step 56: obj_val = 4638.153772843135 in iteration time 1.0678439140319824
+[2025-08-21 15:40:36.549790] Problem instance_1.pickle: start solve step: 57
+[2025-08-21 15:40:37.400767] Problem instance_1.pickle: Finished LNS step 57: obj_val = 4638.153772843135 in iteration time 0.8509650230407715
+[2025-08-21 15:40:37.400923] Problem instance_1.pickle: start solve step: 58
+[2025-08-21 15:40:38.252567] Problem instance_1.pickle: Finished LNS step 58: obj_val = 4638.153772843135 in iteration time 0.8516325950622559
+[2025-08-21 15:40:38.252745] Problem instance_1.pickle: start solve step: 59
+[2025-08-21 15:40:39.279915] Problem instance_1.pickle: Finished LNS step 59: obj_val = 4638.153772843135 in iteration time 1.0271592140197754
+[2025-08-21 15:40:39.280090] Problem instance_1.pickle: start solve step: 60
+[2025-08-21 15:40:40.127758] Problem instance_1.pickle: Finished LNS step 60: obj_val = 4638.153772843135 in iteration time 0.8476574420928955
+[2025-08-21 15:40:40.127891] Problem instance_1.pickle: start solve step: 61
+[2025-08-21 15:40:41.153539] Problem instance_1.pickle: Finished LNS step 61: obj_val = 4638.153772843135 in iteration time 1.0256359577178955
+[2025-08-21 15:40:41.153673] Problem instance_1.pickle: start solve step: 62
+[2025-08-21 15:40:41.997083] Problem instance_1.pickle: Finished LNS step 62: obj_val = 4638.153772843135 in iteration time 0.8433971405029297
+[2025-08-21 15:40:41.997242] Problem instance_1.pickle: start solve step: 63
+[2025-08-21 15:40:42.848252] Problem instance_1.pickle: Finished LNS step 63: obj_val = 4638.153772843135 in iteration time 0.8510000705718994
+[2025-08-21 15:40:42.848416] Problem instance_1.pickle: start solve step: 64
+[2025-08-21 15:40:43.701278] Problem instance_1.pickle: Finished LNS step 64: obj_val = 4638.153772843135 in iteration time 0.8528506755828857
+[2025-08-21 15:40:43.701439] Problem instance_1.pickle: start solve step: 65
+[2025-08-21 15:40:44.752354] Problem instance_1.pickle: Finished LNS step 65: obj_val = 4638.153772843135 in iteration time 1.050905466079712
+[2025-08-21 15:40:44.752550] Problem instance_1.pickle: start solve step: 66
+[2025-08-21 15:40:45.590929] Problem instance_1.pickle: Finished LNS step 66: obj_val = 4638.153772843135 in iteration time 0.838369607925415
+[2025-08-21 15:40:45.591082] Problem instance_1.pickle: start solve step: 67
+[2025-08-21 15:40:46.631849] Problem instance_1.pickle: Finished LNS step 67: obj_val = 4638.153772843135 in iteration time 1.0407559871673584
+[2025-08-21 15:40:46.632011] Problem instance_1.pickle: start solve step: 68
+[2025-08-21 15:40:47.476757] Problem instance_1.pickle: Finished LNS step 68: obj_val = 4638.153772843135 in iteration time 0.8447232246398926
+[2025-08-21 15:40:47.476951] Problem instance_1.pickle: start solve step: 69
+[2025-08-21 15:40:48.319463] Problem instance_1.pickle: Finished LNS step 69: obj_val = 4638.153772843135 in iteration time 0.8424992561340332
+[2025-08-21 15:40:48.319617] Problem instance_1.pickle: start solve step: 70
+[2025-08-21 15:40:49.353118] Problem instance_1.pickle: Finished LNS step 70: obj_val = 4638.153772843135 in iteration time 1.0334913730621338
+[2025-08-21 15:40:49.353300] Problem instance_1.pickle: start solve step: 71
+[2025-08-21 15:40:50.196747] Problem instance_1.pickle: Finished LNS step 71: obj_val = 4638.153772843135 in iteration time 0.8434364795684814
+[2025-08-21 15:40:50.196932] Problem instance_1.pickle: start solve step: 72
+[2025-08-21 15:40:51.048228] Problem instance_1.pickle: Finished LNS step 72: obj_val = 4638.153772843135 in iteration time 0.8512847423553467
+[2025-08-21 15:40:51.048391] Problem instance_1.pickle: start solve step: 73
+[2025-08-21 15:40:52.102321] Problem instance_1.pickle: Finished LNS step 73: obj_val = 4638.153772843135 in iteration time 1.0539133548736572
+[2025-08-21 15:40:52.102488] Problem instance_1.pickle: start solve step: 74
+[2025-08-21 15:40:52.965780] Problem instance_1.pickle: Finished LNS step 74: obj_val = 4638.153772843135 in iteration time 0.8632817268371582
+[2025-08-21 15:40:52.965945] Problem instance_1.pickle: start solve step: 75
+[2025-08-21 15:40:53.802377] Problem instance_1.pickle: Finished LNS step 75: obj_val = 4638.153772843135 in iteration time 0.836421012878418
+[2025-08-21 15:40:53.802529] Problem instance_1.pickle: start solve step: 76
+[2025-08-21 15:40:54.682702] Problem instance_1.pickle: Finished LNS step 76: obj_val = 4638.153772843135 in iteration time 0.880152702331543
+[2025-08-21 15:40:54.682876] Problem instance_1.pickle: start solve step: 77
+[2025-08-21 15:40:55.734555] Problem instance_1.pickle: Finished LNS step 77: obj_val = 4638.153772843135 in iteration time 1.0516691207885742
+[2025-08-21 15:40:55.734745] Problem instance_1.pickle: start solve step: 78
+[2025-08-21 15:40:56.575540] Problem instance_1.pickle: Finished LNS step 78: obj_val = 4638.153772843135 in iteration time 0.8407847881317139
+[2025-08-21 15:40:56.575721] Problem instance_1.pickle: start solve step: 79
+[2025-08-21 15:40:57.428346] Problem instance_1.pickle: Finished LNS step 79: obj_val = 4638.153772843135 in iteration time 0.8526153564453125
+[2025-08-21 15:40:57.428499] Problem instance_1.pickle: start solve step: 80
+[2025-08-21 15:40:58.452991] Problem instance_1.pickle: Finished LNS step 80: obj_val = 4638.153772843135 in iteration time 1.0244810581207275
+[2025-08-21 15:40:58.453132] Problem instance_1.pickle: start solve step: 81
+[2025-08-21 15:40:59.315784] Problem instance_1.pickle: Finished LNS step 81: obj_val = 4638.153772843135 in iteration time 0.862640380859375
+[2025-08-21 15:40:59.315947] Problem instance_1.pickle: start solve step: 82
+[2025-08-21 15:41:00.357361] Problem instance_1.pickle: Finished LNS step 82: obj_val = 4638.153772843135 in iteration time 1.04140305519104
+[2025-08-21 15:41:00.357528] Problem instance_1.pickle: start solve step: 83
+[2025-08-21 15:41:01.220960] Problem instance_1.pickle: Finished LNS step 83: obj_val = 4638.153772843135 in iteration time 0.8634212017059326
+[2025-08-21 15:41:01.221113] Problem instance_1.pickle: start solve step: 84
+[2025-08-21 15:41:02.063387] Problem instance_1.pickle: Finished LNS step 84: obj_val = 4638.153772843135 in iteration time 0.8422629833221436
+[2025-08-21 15:41:02.063565] Problem instance_1.pickle: start solve step: 85
+[2025-08-21 15:41:02.906474] Problem instance_1.pickle: Finished LNS step 85: obj_val = 4638.153772843135 in iteration time 0.8428988456726074
+[2025-08-21 15:41:02.906633] Problem instance_1.pickle: start solve step: 86
+[2025-08-21 15:41:03.940376] Problem instance_1.pickle: Finished LNS step 86: obj_val = 4638.153772843135 in iteration time 1.0337328910827637
+[2025-08-21 15:41:03.940522] Problem instance_1.pickle: start solve step: 87
+[2025-08-21 15:41:04.778457] Problem instance_1.pickle: Finished LNS step 87: obj_val = 4638.153772843135 in iteration time 0.8379249572753906
+[2025-08-21 15:41:04.778618] Problem instance_1.pickle: start solve step: 88
+[2025-08-21 15:41:05.805827] Problem instance_1.pickle: Finished LNS step 88: obj_val = 4638.153772843135 in iteration time 1.0271973609924316
+[2025-08-21 15:41:05.806004] Problem instance_1.pickle: start solve step: 89
+[2025-08-21 15:41:06.655666] Problem instance_1.pickle: Finished LNS step 89: obj_val = 4638.153772843135 in iteration time 0.8496522903442383
+[2025-08-21 15:41:06.655850] Problem instance_1.pickle: start solve step: 90
+[2025-08-21 15:41:07.513134] Problem instance_1.pickle: Finished LNS step 90: obj_val = 4638.153772843135 in iteration time 0.8572726249694824
+[2025-08-21 15:41:07.513300] Problem instance_1.pickle: start solve step: 91
+[2025-08-21 15:41:08.544005] Problem instance_1.pickle: Finished LNS step 91: obj_val = 4638.153772843135 in iteration time 1.0306949615478516
+[2025-08-21 15:41:08.544153] Problem instance_1.pickle: start solve step: 92
+[2025-08-21 15:41:09.397752] Problem instance_1.pickle: Finished LNS step 92: obj_val = 4638.153772843135 in iteration time 0.8535783290863037
+[2025-08-21 15:41:09.397908] Problem instance_1.pickle: start solve step: 93
+[2025-08-21 15:41:10.234350] Problem instance_1.pickle: Finished LNS step 93: obj_val = 4638.153772843135 in iteration time 0.8364303112030029
+[2025-08-21 15:41:10.234521] Problem instance_1.pickle: start solve step: 94
+[2025-08-21 15:41:11.280444] Problem instance_1.pickle: Finished LNS step 94: obj_val = 4638.153772843135 in iteration time 1.0459113121032715
+[2025-08-21 15:41:11.280606] Problem instance_1.pickle: start solve step: 95
+[2025-08-21 15:41:12.134646] Problem instance_1.pickle: Finished LNS step 95: obj_val = 4638.153772843135 in iteration time 0.8540160655975342
+[2025-08-21 15:41:12.134815] Problem instance_1.pickle: start solve step: 96
+[2025-08-21 15:41:12.975800] Problem instance_1.pickle: Finished LNS step 96: obj_val = 4638.153772843135 in iteration time 0.8409736156463623
+[2025-08-21 15:41:12.975968] Problem instance_1.pickle: start solve step: 97
+[2025-08-21 15:41:13.827274] Problem instance_1.pickle: Finished LNS step 97: obj_val = 4638.153772843135 in iteration time 0.8512952327728271
+[2025-08-21 15:41:13.827452] Problem instance_1.pickle: start solve step: 98
+[2025-08-21 15:41:14.864280] Problem instance_1.pickle: Finished LNS step 98: obj_val = 4638.153772843135 in iteration time 1.0368165969848633
+[2025-08-21 15:41:14.864470] Problem instance_1.pickle: start solve step: 99
+[2025-08-21 15:41:15.715164] Problem instance_1.pickle: Finished LNS step 99: obj_val = 4638.153772843135 in iteration time 0.8506832122802734
+[2025-08-21 15:41:15.715322] Problem instance_1.pickle: start solve step: 100
+[2025-08-21 15:41:16.554018] Problem instance_1.pickle: Finished LNS step 100: obj_val = 4638.153772843135 in iteration time 0.8386862277984619
+[2025-08-21 15:41:16.554193] Problem instance_1.pickle: start solve step: 101
+[2025-08-21 15:41:17.598107] Problem instance_1.pickle: Finished LNS step 101: obj_val = 4638.153772843135 in iteration time 1.0439035892486572
+[2025-08-21 15:41:17.598270] Problem instance_1.pickle: start solve step: 102
+[2025-08-21 15:41:18.454247] Problem instance_1.pickle: Finished LNS step 102: obj_val = 4638.153772843135 in iteration time 0.8559653759002686
+[2025-08-21 15:41:18.454413] Problem instance_1.pickle: start solve step: 103
+[2025-08-21 15:41:19.487674] Problem instance_1.pickle: Finished LNS step 103: obj_val = 4638.153772843135 in iteration time 1.0332517623901367
+[2025-08-21 15:41:19.487836] Problem instance_1.pickle: start solve step: 104
+[2025-08-21 15:41:20.337749] Problem instance_1.pickle: Finished LNS step 104: obj_val = 4638.153772843135 in iteration time 0.8499019145965576
+[2025-08-21 15:41:20.337898] Problem instance_1.pickle: start solve step: 105
+[2025-08-21 15:41:21.185131] Problem instance_1.pickle: Finished LNS step 105: obj_val = 4638.153772843135 in iteration time 0.8472099304199219
+[2025-08-21 15:41:21.185302] Problem instance_1.pickle: start solve step: 106
+[2025-08-21 15:41:22.034096] Problem instance_1.pickle: Finished LNS step 106: obj_val = 4638.153772843135 in iteration time 0.8487825393676758
+[2025-08-21 15:41:22.034255] Problem instance_1.pickle: start solve step: 107
+[2025-08-21 15:41:23.086401] Problem instance_1.pickle: Finished LNS step 107: obj_val = 4638.153772843135 in iteration time 1.0521354675292969
+[2025-08-21 15:41:23.086547] Problem instance_1.pickle: start solve step: 108
+[2025-08-21 15:41:23.933430] Problem instance_1.pickle: Finished LNS step 108: obj_val = 4638.153772843135 in iteration time 0.8468706607818604
+[2025-08-21 15:41:23.933577] Problem instance_1.pickle: start solve step: 109
+[2025-08-21 15:41:24.773325] Problem instance_1.pickle: Finished LNS step 109: obj_val = 4638.153772843135 in iteration time 0.8397383689880371
+[2025-08-21 15:41:24.773475] Problem instance_1.pickle: start solve step: 110
+[2025-08-21 15:41:25.801098] Problem instance_1.pickle: Finished LNS step 110: obj_val = 4638.153772843135 in iteration time 1.0276129245758057
+[2025-08-21 15:41:25.801244] Problem instance_1.pickle: start solve step: 111
+[2025-08-21 15:41:26.652055] Problem instance_1.pickle: Finished LNS step 111: obj_val = 4638.153772843135 in iteration time 0.8508000373840332
+[2025-08-21 15:41:26.652228] Problem instance_1.pickle: start solve step: 112
+[2025-08-21 15:41:27.678293] Problem instance_1.pickle: Finished LNS step 112: obj_val = 4638.153772843135 in iteration time 1.026055097579956
+[2025-08-21 15:41:27.678456] Problem instance_1.pickle: start solve step: 113
+[2025-08-21 15:41:28.524675] Problem instance_1.pickle: Finished LNS step 113: obj_val = 4638.153772843135 in iteration time 0.8462095260620117
+[2025-08-21 15:41:28.524837] Problem instance_1.pickle: start solve step: 114
+[2025-08-21 15:41:29.361682] Problem instance_1.pickle: Finished LNS step 114: obj_val = 4638.153772843135 in iteration time 0.8368322849273682
+[2025-08-21 15:41:29.361828] Problem instance_1.pickle: start solve step: 115
+[2025-08-21 15:41:30.208692] Problem instance_1.pickle: Finished LNS step 115: obj_val = 4638.153772843135 in iteration time 0.8468530178070068
+[2025-08-21 15:41:30.208848] Problem instance_1.pickle: start solve step: 116
+[2025-08-21 15:41:31.269788] Problem instance_1.pickle: Finished LNS step 116: obj_val = 4638.153772843135 in iteration time 1.060929775238037
+[2025-08-21 15:41:31.269946] Problem instance_1.pickle: start solve step: 117
+[2025-08-21 15:41:32.141476] Problem instance_1.pickle: Finished LNS step 117: obj_val = 4638.153772843135 in iteration time 0.8715178966522217
+[2025-08-21 15:41:32.141640] Problem instance_1.pickle: start solve step: 118
+[2025-08-21 15:41:33.183782] Problem instance_1.pickle: Finished LNS step 118: obj_val = 4638.153772843135 in iteration time 1.042130947113037
+[2025-08-21 15:41:33.183935] Problem instance_1.pickle: start solve step: 119
+[2025-08-21 15:41:34.040076] Problem instance_1.pickle: Finished LNS step 119: obj_val = 4638.153772843135 in iteration time 0.8561315536499023
+[2025-08-21 15:41:34.040268] Problem instance_1.pickle: start solve step: 120
+[2025-08-21 15:41:34.927314] Problem instance_1.pickle: Finished LNS step 120: obj_val = 4638.153772843135 in iteration time 0.8870351314544678
+[2025-08-21 15:41:34.927471] Problem instance_1.pickle: start solve step: 121
+[2025-08-21 15:41:35.981881] Problem instance_1.pickle: Finished LNS step 121: obj_val = 4638.153772843135 in iteration time 1.0544006824493408
+[2025-08-21 15:41:35.982044] Problem instance_1.pickle: start solve step: 122
+[2025-08-21 15:41:36.849191] Problem instance_1.pickle: Finished LNS step 122: obj_val = 4638.153772843135 in iteration time 0.8671379089355469
+[2025-08-21 15:41:36.849337] Problem instance_1.pickle: start solve step: 123
+[2025-08-21 15:41:37.696806] Problem instance_1.pickle: Finished LNS step 123: obj_val = 4638.153772843135 in iteration time 0.8474578857421875
+[2025-08-21 15:41:37.696957] Problem instance_1.pickle: start solve step: 124
+[2025-08-21 15:41:38.728442] Problem instance_1.pickle: Finished LNS step 124: obj_val = 4638.153772843135 in iteration time 1.0314748287200928
+[2025-08-21 15:41:38.728579] Problem instance_1.pickle: start solve step: 125
+[2025-08-21 15:41:39.567838] Problem instance_1.pickle: Finished LNS step 125: obj_val = 4638.153772843135 in iteration time 0.8392479419708252
+[2025-08-21 15:41:39.567998] Problem instance_1.pickle: start solve step: 126
+[2025-08-21 15:41:40.408273] Problem instance_1.pickle: Finished LNS step 126: obj_val = 4638.153772843135 in iteration time 0.8402643203735352
+[2025-08-21 15:41:40.408437] Problem instance_1.pickle: start solve step: 127
+[2025-08-21 15:41:41.270027] Problem instance_1.pickle: Finished LNS step 127: obj_val = 4638.153772843135 in iteration time 0.8615801334381104
+[2025-08-21 15:41:41.270186] Problem instance_1.pickle: start solve step: 128
+[2025-08-21 15:41:42.309612] Problem instance_1.pickle: Finished LNS step 128: obj_val = 4638.153772843135 in iteration time 1.039412260055542
+[2025-08-21 15:41:42.309744] Problem instance_1.pickle: start solve step: 129
+[2025-08-21 15:41:43.144460] Problem instance_1.pickle: Finished LNS step 129: obj_val = 4638.153772843135 in iteration time 0.834705114364624
+[2025-08-21 15:41:43.144622] Problem instance_1.pickle: start solve step: 130
+[2025-08-21 15:41:43.975362] Problem instance_1.pickle: Finished LNS step 130: obj_val = 4638.153772843135 in iteration time 0.8307006359100342
+[2025-08-21 15:41:43.975553] Problem instance_1.pickle: start solve step: 131
+[2025-08-21 15:41:44.999714] Problem instance_1.pickle: Finished LNS step 131: obj_val = 4638.153772843135 in iteration time 1.0241515636444092
+[2025-08-21 15:41:44.999875] Problem instance_1.pickle: start solve step: 132
+[2025-08-21 15:41:45.836245] Problem instance_1.pickle: Finished LNS step 132: obj_val = 4638.153772843135 in iteration time 0.8363595008850098
+[2025-08-21 15:41:45.836432] Problem instance_1.pickle: start solve step: 133
+[2025-08-21 15:41:46.875404] Problem instance_1.pickle: Finished LNS step 133: obj_val = 4638.153772843135 in iteration time 1.0389602184295654
+[2025-08-21 15:41:46.875565] Problem instance_1.pickle: start solve step: 134
+[2025-08-21 15:41:47.732716] Problem instance_1.pickle: Finished LNS step 134: obj_val = 4638.153772843135 in iteration time 0.8571386337280273
+[2025-08-21 15:41:47.732915] Problem instance_1.pickle: start solve step: 135
+[2025-08-21 15:41:48.583308] Problem instance_1.pickle: Finished LNS step 135: obj_val = 4638.153772843135 in iteration time 0.8503804206848145
+[2025-08-21 15:41:48.583484] Problem instance_1.pickle: start solve step: 136
+[2025-08-21 15:41:49.433815] Problem instance_1.pickle: Finished LNS step 136: obj_val = 4638.153772843135 in iteration time 0.8503203392028809
+[2025-08-21 15:41:49.433986] Problem instance_1.pickle: start solve step: 137
+[2025-08-21 15:41:50.521618] Problem instance_1.pickle: Finished LNS step 137: obj_val = 4638.153772843135 in iteration time 1.0876209735870361
+[2025-08-21 15:41:50.521768] Problem instance_1.pickle: start solve step: 138
+[2025-08-21 15:41:51.370712] Problem instance_1.pickle: Finished LNS step 138: obj_val = 4638.153772843135 in iteration time 0.848933219909668
+[2025-08-21 15:41:51.370872] Problem instance_1.pickle: start solve step: 139
+[2025-08-21 15:41:52.223021] Problem instance_1.pickle: Finished LNS step 139: obj_val = 4638.153772843135 in iteration time 0.8521361351013184
+[2025-08-21 15:41:52.223172] Problem instance_1.pickle: start solve step: 140
+[2025-08-21 15:41:53.262650] Problem instance_1.pickle: Finished LNS step 140: obj_val = 4638.153772843135 in iteration time 1.0394673347473145
+[2025-08-21 15:41:53.262795] Problem instance_1.pickle: start solve step: 141
+[2025-08-21 15:41:54.099035] Problem instance_1.pickle: Finished LNS step 141: obj_val = 4638.153772843135 in iteration time 0.8362293243408203
+[2025-08-21 15:41:54.099197] Problem instance_1.pickle: start solve step: 142
+[2025-08-21 15:41:54.934869] Problem instance_1.pickle: Finished LNS step 142: obj_val = 4638.153772843135 in iteration time 0.8356611728668213
+[2025-08-21 15:41:54.935010] Problem instance_1.pickle: start solve step: 143
+[2025-08-21 15:41:55.974256] Problem instance_1.pickle: Finished LNS step 143: obj_val = 4638.153772843135 in iteration time 1.039210319519043
+[2025-08-21 15:41:55.974435] Problem instance_1.pickle: start solve step: 144
+[2025-08-21 15:41:56.814990] Problem instance_1.pickle: Finished LNS step 144: obj_val = 4638.153772843135 in iteration time 0.8405442237854004
+[2025-08-21 15:41:56.815168] Problem instance_1.pickle: start solve step: 145
+[2025-08-21 15:41:57.795262] Problem instance_1.pickle: Finished LNS step 145: obj_val = 4638.153772843135 in iteration time 0.9800822734832764
+[2025-08-21 15:41:57.795481] Problem instance_1.pickle: start solve step: 146
+[2025-08-21 15:41:58.907951] Problem instance_1.pickle: Finished LNS step 146: obj_val = 4638.153772843135 in iteration time 1.1124582290649414
+[2025-08-21 15:41:58.908134] Problem instance_1.pickle: start solve step: 147
+[2025-08-21 15:41:59.839477] Problem instance_1.pickle: Finished LNS step 147: obj_val = 4638.153772843135 in iteration time 0.9313318729400635
+[2025-08-21 15:41:59.839675] Problem instance_1.pickle: start solve step: 148
+[2025-08-21 15:42:00.769332] Problem instance_1.pickle: Finished LNS step 148: obj_val = 4638.153772843135 in iteration time 0.9296445846557617
+[2025-08-21 15:42:00.769479] Problem instance_1.pickle: start solve step: 149
+[2025-08-21 15:42:01.889876] Problem instance_1.pickle: Finished LNS step 149: obj_val = 4638.153772843135 in iteration time 1.120384693145752
+[2025-08-21 15:42:01.890059] Problem instance_1.pickle: start solve step: 150
+[2025-08-21 15:42:02.825052] Problem instance_1.pickle: Finished LNS step 150: obj_val = 4638.153772843135 in iteration time 0.9349822998046875
+[2025-08-21 15:42:02.825212] Problem instance_1.pickle: start solve step: 151
+[2025-08-21 15:42:03.755680] Problem instance_1.pickle: Finished LNS step 151: obj_val = 4638.153772843135 in iteration time 0.9304566383361816
+[2025-08-21 15:42:03.755830] Problem instance_1.pickle: start solve step: 152
+[2025-08-21 15:42:04.877257] Problem instance_1.pickle: Finished LNS step 152: obj_val = 4638.153772843135 in iteration time 1.1214170455932617
+[2025-08-21 15:42:04.877415] Problem instance_1.pickle: start solve step: 153
+[2025-08-21 15:42:05.808254] Problem instance_1.pickle: Finished LNS step 153: obj_val = 4638.153772843135 in iteration time 0.9308266639709473
+[2025-08-21 15:42:05.808407] Problem instance_1.pickle: start solve step: 154
+[2025-08-21 15:42:06.747542] Problem instance_1.pickle: Finished LNS step 154: obj_val = 4638.153772843135 in iteration time 0.9391224384307861
+[2025-08-21 15:42:06.747694] Problem instance_1.pickle: start solve step: 155
+[2025-08-21 15:42:07.869293] Problem instance_1.pickle: Finished LNS step 155: obj_val = 4638.153772843135 in iteration time 1.1215872764587402
+[2025-08-21 15:42:07.869471] Problem instance_1.pickle: start solve step: 156
+[2025-08-21 15:42:08.801548] Problem instance_1.pickle: Finished LNS step 156: obj_val = 4638.153772843135 in iteration time 0.9320664405822754
+[2025-08-21 15:42:08.801725] Problem instance_1.pickle: start solve step: 157
+[2025-08-21 15:42:09.733179] Problem instance_1.pickle: Finished LNS step 157: obj_val = 4638.153772843135 in iteration time 0.9314432144165039
+[2025-08-21 15:42:09.733353] Problem instance_1.pickle: start solve step: 158
+[2025-08-21 15:42:10.849691] Problem instance_1.pickle: Finished LNS step 158: obj_val = 4638.153772843135 in iteration time 1.1163265705108643
+[2025-08-21 15:42:10.849867] Problem instance_1.pickle: start solve step: 159
+[2025-08-21 15:42:11.788406] Problem instance_1.pickle: Finished LNS step 159: obj_val = 4638.153772843135 in iteration time 0.9385271072387695
+[2025-08-21 15:42:11.788576] Problem instance_1.pickle: start solve step: 160
+[2025-08-21 15:42:12.724684] Problem instance_1.pickle: Finished LNS step 160: obj_val = 4638.153772843135 in iteration time 0.9360971450805664
+[2025-08-21 15:42:12.724860] Problem instance_1.pickle: start solve step: 161
+[2025-08-21 15:42:13.834829] Problem instance_1.pickle: Finished LNS step 161: obj_val = 4638.153772843135 in iteration time 1.109956979751587
+[2025-08-21 15:42:13.834997] Problem instance_1.pickle: start solve step: 162
+[2025-08-21 15:42:14.764895] Problem instance_1.pickle: Finished LNS step 162: obj_val = 4638.153772843135 in iteration time 0.929887056350708
+[2025-08-21 15:42:14.765039] Problem instance_1.pickle: start solve step: 163
+[2025-08-21 15:42:15.688421] Problem instance_1.pickle: Finished LNS step 163: obj_val = 4638.153772843135 in iteration time 0.9233710765838623
+[2025-08-21 15:42:15.688606] Problem instance_1.pickle: start solve step: 164
+[2025-08-21 15:42:16.817265] Problem instance_1.pickle: Finished LNS step 164: obj_val = 4638.153772843135 in iteration time 1.1286494731903076
+[2025-08-21 15:42:16.817440] Problem instance_1.pickle: start solve step: 165
+[2025-08-21 15:42:17.744613] Problem instance_1.pickle: Finished LNS step 165: obj_val = 4638.153772843135 in iteration time 0.927161455154419
+[2025-08-21 15:42:17.744767] Problem instance_1.pickle: start solve step: 166
+[2025-08-21 15:42:18.674028] Problem instance_1.pickle: Finished LNS step 166: obj_val = 4638.153772843135 in iteration time 0.9292480945587158
+[2025-08-21 15:42:18.674235] Problem instance_1.pickle: start solve step: 167
+[2025-08-21 15:42:19.783409] Problem instance_1.pickle: Finished LNS step 167: obj_val = 4638.153772843135 in iteration time 1.1091628074645996
+[2025-08-21 15:42:19.783580] Problem instance_1.pickle: start solve step: 168
+[2025-08-21 15:42:20.719449] Problem instance_1.pickle: Finished LNS step 168: obj_val = 4638.153772843135 in iteration time 0.9358587265014648
+[2025-08-21 15:42:20.719624] Problem instance_1.pickle: start solve step: 169
+[2025-08-21 15:42:21.662684] Problem instance_1.pickle: Finished LNS step 169: obj_val = 4638.153772843135 in iteration time 0.9430499076843262
+[2025-08-21 15:42:21.662856] Problem instance_1.pickle: start solve step: 170
+[2025-08-21 15:42:22.806682] Problem instance_1.pickle: Finished LNS step 170: obj_val = 4638.153772843135 in iteration time 1.1438157558441162
+[2025-08-21 15:42:22.806850] Problem instance_1.pickle: start solve step: 171
+[2025-08-21 15:42:23.735117] Problem instance_1.pickle: Finished LNS step 171: obj_val = 4638.153772843135 in iteration time 0.9282565116882324
+[2025-08-21 15:42:23.735298] Problem instance_1.pickle: start solve step: 172
+[2025-08-21 15:42:24.671550] Problem instance_1.pickle: Finished LNS step 172: obj_val = 4638.153772843135 in iteration time 0.9362320899963379
+[2025-08-21 15:42:24.671718] Problem instance_1.pickle: start solve step: 173
+[2025-08-21 15:42:25.802063] Problem instance_1.pickle: Finished LNS step 173: obj_val = 4638.153772843135 in iteration time 1.1303327083587646
+[2025-08-21 15:42:25.802240] Problem instance_1.pickle: start solve step: 174
+[2025-08-21 15:42:26.730401] Problem instance_1.pickle: Finished LNS step 174: obj_val = 4638.153772843135 in iteration time 0.9281511306762695
+[2025-08-21 15:42:26.730577] Problem instance_1.pickle: start solve step: 175
+[2025-08-21 15:42:27.671160] Problem instance_1.pickle: Finished LNS step 175: obj_val = 4638.153772843135 in iteration time 0.9405703544616699
+[2025-08-21 15:42:27.671325] Problem instance_1.pickle: start solve step: 176
+[2025-08-21 15:42:28.785630] Problem instance_1.pickle: Finished LNS step 176: obj_val = 4638.153772843135 in iteration time 1.1142950057983398
+[2025-08-21 15:42:28.785783] Problem instance_1.pickle: start solve step: 177
+[2025-08-21 15:42:29.715874] Problem instance_1.pickle: Finished LNS step 177: obj_val = 4638.153772843135 in iteration time 0.9300789833068848
+[2025-08-21 15:42:29.716050] Problem instance_1.pickle: start solve step: 178
+[2025-08-21 15:42:30.643474] Problem instance_1.pickle: Finished LNS step 178: obj_val = 4638.153772843135 in iteration time 0.9274108409881592
+[2025-08-21 15:42:30.643701] Problem instance_1.pickle: start solve step: 179
+[2025-08-21 15:42:31.787693] Problem instance_1.pickle: Finished LNS step 179: obj_val = 4638.153772843135 in iteration time 1.1439812183380127
+[2025-08-21 15:42:31.787863] Problem instance_1.pickle: start solve step: 180
+[2025-08-21 15:42:32.716236] Problem instance_1.pickle: Finished LNS step 180: obj_val = 4638.153772843135 in iteration time 0.9283614158630371
+[2025-08-21 15:42:32.716415] Problem instance_1.pickle: start solve step: 181
+[2025-08-21 15:42:33.649371] Problem instance_1.pickle: Finished LNS step 181: obj_val = 4638.153772843135 in iteration time 0.9329445362091064
+[2025-08-21 15:42:33.649557] Problem instance_1.pickle: start solve step: 182
+[2025-08-21 15:42:34.754408] Problem instance_1.pickle: Finished LNS step 182: obj_val = 4638.153772843135 in iteration time 1.1048405170440674
+[2025-08-21 15:42:34.754584] Problem instance_1.pickle: start solve step: 183
+[2025-08-21 15:42:35.694018] Problem instance_1.pickle: Finished LNS step 183: obj_val = 4638.153772843135 in iteration time 0.9394204616546631
+[2025-08-21 15:42:35.694197] Problem instance_1.pickle: start solve step: 184
+[2025-08-21 15:42:36.633965] Problem instance_1.pickle: Finished LNS step 184: obj_val = 4638.153772843135 in iteration time 0.9397575855255127
+[2025-08-21 15:42:36.634120] Problem instance_1.pickle: start solve step: 185
+[2025-08-21 15:42:37.783052] Problem instance_1.pickle: Finished LNS step 185: obj_val = 4638.153772843135 in iteration time 1.148921012878418
+[2025-08-21 15:42:37.783198] Problem instance_1.pickle: start solve step: 186
+[2025-08-21 15:42:38.723251] Problem instance_1.pickle: Finished LNS step 186: obj_val = 4638.153772843135 in iteration time 0.9400413036346436
+[2025-08-21 15:42:38.723428] Problem instance_1.pickle: start solve step: 187
+[2025-08-21 15:42:39.662469] Problem instance_1.pickle: Finished LNS step 187: obj_val = 4638.153772843135 in iteration time 0.9390294551849365
+[2025-08-21 15:42:39.662635] Problem instance_1.pickle: start solve step: 188
+[2025-08-21 15:42:40.780664] Problem instance_1.pickle: Finished LNS step 188: obj_val = 4638.153772843135 in iteration time 1.118009328842163
+[2025-08-21 15:42:40.780850] Problem instance_1.pickle: start solve step: 189
+[2025-08-21 15:42:41.729256] Problem instance_1.pickle: Finished LNS step 189: obj_val = 4638.153772843135 in iteration time 0.9483959674835205
+[2025-08-21 15:42:41.729427] Problem instance_1.pickle: start solve step: 190
+[2025-08-21 15:42:42.654088] Problem instance_1.pickle: Finished LNS step 190: obj_val = 4638.153772843135 in iteration time 0.9246516227722168
+[2025-08-21 15:42:42.654259] Problem instance_1.pickle: start solve step: 191
+[2025-08-21 15:42:43.785393] Problem instance_1.pickle: Finished LNS step 191: obj_val = 4638.153772843135 in iteration time 1.1311233043670654
+[2025-08-21 15:42:43.785553] Problem instance_1.pickle: start solve step: 192
+[2025-08-21 15:42:44.710781] Problem instance_1.pickle: Finished LNS step 192: obj_val = 4638.153772843135 in iteration time 0.925217866897583
+[2025-08-21 15:42:44.710958] Problem instance_1.pickle: start solve step: 193
+[2025-08-21 15:42:45.645108] Problem instance_1.pickle: Finished LNS step 193: obj_val = 4638.153772843135 in iteration time 0.9341378211975098
+[2025-08-21 15:42:45.645268] Problem instance_1.pickle: start solve step: 194
+[2025-08-21 15:42:46.763585] Problem instance_1.pickle: Finished LNS step 194: obj_val = 4638.153772843135 in iteration time 1.1183066368103027
+[2025-08-21 15:42:46.763760] Problem instance_1.pickle: start solve step: 195
+[2025-08-21 15:42:47.697252] Problem instance_1.pickle: Finished LNS step 195: obj_val = 4638.153772843135 in iteration time 0.9334802627563477
+[2025-08-21 15:42:47.697414] Problem instance_1.pickle: start solve step: 196
+[2025-08-21 15:42:48.629214] Problem instance_1.pickle: Finished LNS step 196: obj_val = 4638.153772843135 in iteration time 0.9317891597747803
+[2025-08-21 15:42:48.629364] Problem instance_1.pickle: start solve step: 197
+[2025-08-21 15:42:49.745877] Problem instance_1.pickle: Finished LNS step 197: obj_val = 4638.153772843135 in iteration time 1.116501808166504
+[2025-08-21 15:42:49.746062] Problem instance_1.pickle: start solve step: 198
+[2025-08-21 15:42:50.684033] Problem instance_1.pickle: Finished LNS step 198: obj_val = 4638.153772843135 in iteration time 0.9379591941833496
+[2025-08-21 15:42:50.684218] Problem instance_1.pickle: start solve step: 199
+[2025-08-21 15:42:51.618669] Problem instance_1.pickle: Finished LNS step 199: obj_val = 4638.153772843135 in iteration time 0.934441328048706
+[2025-08-21 15:42:51.618819] Problem instance_1.pickle: start solve step: 200
+[2025-08-21 15:42:52.747200] Problem instance_1.pickle: Finished LNS step 200: obj_val = 4638.153772843135 in iteration time 1.1283705234527588
+[2025-08-21 15:42:52.747368] Problem instance_1.pickle: start solve step: 201
+[2025-08-21 15:42:53.674597] Problem instance_1.pickle: Finished LNS step 201: obj_val = 4638.153772843135 in iteration time 0.9272170066833496
+[2025-08-21 15:42:53.674748] Problem instance_1.pickle: start solve step: 202
+[2025-08-21 15:42:54.609037] Problem instance_1.pickle: Finished LNS step 202: obj_val = 4638.153772843135 in iteration time 0.9342765808105469
+[2025-08-21 15:42:54.609191] Problem instance_1.pickle: start solve step: 203
+[2025-08-21 15:42:55.542396] Problem instance_1.pickle: Finished LNS step 203: obj_val = 4638.153772843135 in iteration time 0.9331941604614258
+[2025-08-21 15:42:55.542572] Problem instance_1.pickle: start solve step: 204
+[2025-08-21 15:42:56.675312] Problem instance_1.pickle: Finished LNS step 204: obj_val = 4638.153772843135 in iteration time 1.132728099822998
+[2025-08-21 15:42:56.675473] Problem instance_1.pickle: start solve step: 205
+[2025-08-21 15:42:57.619878] Problem instance_1.pickle: Finished LNS step 205: obj_val = 4638.153772843135 in iteration time 0.944394588470459
+[2025-08-21 15:42:57.620042] Problem instance_1.pickle: start solve step: 206
+[2025-08-21 15:42:58.552656] Problem instance_1.pickle: Finished LNS step 206: obj_val = 4638.153772843135 in iteration time 0.9326026439666748
+[2025-08-21 15:42:58.552812] Problem instance_1.pickle: start solve step: 207
+[2025-08-21 15:42:59.669832] Problem instance_1.pickle: Finished LNS step 207: obj_val = 4638.153772843135 in iteration time 1.117009162902832
+[2025-08-21 15:42:59.670003] Problem instance_1.pickle: start solve step: 208
+[2025-08-21 15:43:00.610625] Problem instance_1.pickle: Finished LNS step 208: obj_val = 4638.153772843135 in iteration time 0.9406116008758545
+[2025-08-21 15:43:00.610782] Problem instance_1.pickle: start solve step: 209
+[2025-08-21 15:43:01.540728] Problem instance_1.pickle: Finished LNS step 209: obj_val = 4638.153772843135 in iteration time 0.9299352169036865
+[2025-08-21 15:43:01.540895] Problem instance_1.pickle: start solve step: 210
+[2025-08-21 15:43:02.670143] Problem instance_1.pickle: Finished LNS step 210: obj_val = 4638.153772843135 in iteration time 1.1292376518249512
+[2025-08-21 15:43:02.670293] Problem instance_1.pickle: start solve step: 211
+[2025-08-21 15:43:03.598048] Problem instance_1.pickle: Finished LNS step 211: obj_val = 4638.153772843135 in iteration time 0.9277434349060059
+[2025-08-21 15:43:03.598206] Problem instance_1.pickle: start solve step: 212
+[2025-08-21 15:43:04.718288] Problem instance_1.pickle: Finished LNS step 212: obj_val = 4638.153772843135 in iteration time 1.120070457458496
+[2025-08-21 15:43:04.718467] Problem instance_1.pickle: start solve step: 213
+[2025-08-21 15:43:05.653282] Problem instance_1.pickle: Finished LNS step 213: obj_val = 4638.153772843135 in iteration time 0.9348037242889404
+[2025-08-21 15:43:05.653433] Problem instance_1.pickle: start solve step: 214
+[2025-08-21 15:43:06.590111] Problem instance_1.pickle: Finished LNS step 214: obj_val = 4638.153772843135 in iteration time 0.9366648197174072
+[2025-08-21 15:43:06.590279] Problem instance_1.pickle: start solve step: 215
+[2025-08-21 15:43:07.534553] Problem instance_1.pickle: Finished LNS step 215: obj_val = 4638.153772843135 in iteration time 0.9442627429962158
+[2025-08-21 15:43:07.534732] Problem instance_1.pickle: start solve step: 216
+[2025-08-21 15:43:08.648716] Problem instance_1.pickle: Finished LNS step 216: obj_val = 4638.153772843135 in iteration time 1.1139724254608154
+[2025-08-21 15:43:08.648899] Problem instance_1.pickle: start solve step: 217
+[2025-08-21 15:43:09.590587] Problem instance_1.pickle: Finished LNS step 217: obj_val = 4638.153772843135 in iteration time 0.9416759014129639
+[2025-08-21 15:43:09.590769] Problem instance_1.pickle: start solve step: 218
+[2025-08-21 15:43:10.701757] Problem instance_1.pickle: Finished LNS step 218: obj_val = 4638.153772843135 in iteration time 1.1109788417816162
+[2025-08-21 15:43:10.701942] Problem instance_1.pickle: start solve step: 219
+[2025-08-21 15:43:11.657251] Problem instance_1.pickle: Finished LNS step 219: obj_val = 4638.153772843135 in iteration time 0.9552977085113525
+[2025-08-21 15:43:11.657406] Problem instance_1.pickle: start solve step: 220
+[2025-08-21 15:43:12.593082] Problem instance_1.pickle: Finished LNS step 220: obj_val = 4638.153772843135 in iteration time 0.9356651306152344
+[2025-08-21 15:43:12.593263] Problem instance_1.pickle: start solve step: 221
+[2025-08-21 15:43:13.712002] Problem instance_1.pickle: Finished LNS step 221: obj_val = 4638.153772843135 in iteration time 1.1187283992767334
+[2025-08-21 15:43:13.712209] Problem instance_1.pickle: start solve step: 222
+[2025-08-21 15:43:14.649346] Problem instance_1.pickle: Finished LNS step 222: obj_val = 4638.153772843135 in iteration time 0.9371263980865479
+[2025-08-21 15:43:14.649502] Problem instance_1.pickle: start solve step: 223
+[2025-08-21 15:43:15.588472] Problem instance_1.pickle: Finished LNS step 223: obj_val = 4638.153772843135 in iteration time 0.9389593601226807
+[2025-08-21 15:43:15.588647] Problem instance_1.pickle: start solve step: 224
+[2025-08-21 15:43:16.718920] Problem instance_1.pickle: Finished LNS step 224: obj_val = 4638.153772843135 in iteration time 1.130263090133667
+[2025-08-21 15:43:16.719088] Problem instance_1.pickle: start solve step: 225
+[2025-08-21 15:43:17.672913] Problem instance_1.pickle: Finished LNS step 225: obj_val = 4638.153772843135 in iteration time 0.9538145065307617
+[2025-08-21 15:43:17.673085] Problem instance_1.pickle: start solve step: 226
+[2025-08-21 15:43:18.597774] Problem instance_1.pickle: Finished LNS step 226: obj_val = 4638.153772843135 in iteration time 0.9246666431427002
+[2025-08-21 15:43:18.597976] Problem instance_1.pickle: start solve step: 227
+[2025-08-21 15:43:19.536717] Problem instance_1.pickle: Finished LNS step 227: obj_val = 4638.153772843135 in iteration time 0.938730001449585
+[2025-08-21 15:43:19.536872] Problem instance_1.pickle: start solve step: 228
+[2025-08-21 15:43:20.659126] Problem instance_1.pickle: Finished LNS step 228: obj_val = 4638.153772843135 in iteration time 1.1222426891326904
+[2025-08-21 15:43:20.659273] Problem instance_1.pickle: start solve step: 229
+[2025-08-21 15:43:21.601611] Problem instance_1.pickle: Finished LNS step 229: obj_val = 4638.153772843135 in iteration time 0.9423255920410156
+[2025-08-21 15:43:21.601781] Problem instance_1.pickle: start solve step: 230
+[2025-08-21 15:43:22.537016] Problem instance_1.pickle: Finished LNS step 230: obj_val = 4638.153772843135 in iteration time 0.9352219104766846
+[2025-08-21 15:43:22.537200] Problem instance_1.pickle: start solve step: 231
+[2025-08-21 15:43:23.659554] Problem instance_1.pickle: Finished LNS step 231: obj_val = 4638.153772843135 in iteration time 1.1223442554473877
+[2025-08-21 15:43:23.659724] Problem instance_1.pickle: start solve step: 232
+[2025-08-21 15:43:24.594472] Problem instance_1.pickle: Finished LNS step 232: obj_val = 4638.153772843135 in iteration time 0.9347360134124756
+[2025-08-21 15:43:24.594621] Problem instance_1.pickle: start solve step: 233
+[2025-08-21 15:43:25.714720] Problem instance_1.pickle: Finished LNS step 233: obj_val = 4638.153772843135 in iteration time 1.1200857162475586
+[2025-08-21 15:43:25.714946] Problem instance_1.pickle: start solve step: 234
+[2025-08-21 15:43:26.648837] Problem instance_1.pickle: Finished LNS step 234: obj_val = 4638.153772843135 in iteration time 0.9338812828063965
+[2025-08-21 15:43:26.648989] Problem instance_1.pickle: start solve step: 235
+[2025-08-21 15:43:27.593097] Problem instance_1.pickle: Finished LNS step 235: obj_val = 4638.153772843135 in iteration time 0.9440972805023193
+[2025-08-21 15:43:27.593263] Problem instance_1.pickle: start solve step: 236
+[2025-08-21 15:43:28.519890] Problem instance_1.pickle: Finished LNS step 236: obj_val = 4638.153772843135 in iteration time 0.9266157150268555
+[2025-08-21 15:43:28.520038] Problem instance_1.pickle: start solve step: 237
+[2025-08-21 15:43:29.668244] Problem instance_1.pickle: Finished LNS step 237: obj_val = 4638.153772843135 in iteration time 1.148176670074463
+[2025-08-21 15:43:29.668397] Problem instance_1.pickle: start solve step: 238
+[2025-08-21 15:43:30.588689] Problem instance_1.pickle: Finished LNS step 238: obj_val = 4638.153772843135 in iteration time 0.9202804565429688
+[2025-08-21 15:43:30.588870] Problem instance_1.pickle: start solve step: 239
+[2025-08-21 15:43:31.517078] Problem instance_1.pickle: Finished LNS step 239: obj_val = 4638.153772843135 in iteration time 0.928196907043457
+[2025-08-21 15:43:31.517233] Problem instance_1.pickle: start solve step: 240
+[2025-08-21 15:43:32.655025] Problem instance_1.pickle: Finished LNS step 240: obj_val = 4638.153772843135 in iteration time 1.1377789974212646
+[2025-08-21 15:43:32.655195] Problem instance_1.pickle: start solve step: 241
+[2025-08-21 15:43:33.582681] Problem instance_1.pickle: Finished LNS step 241: obj_val = 4638.153772843135 in iteration time 0.9274749755859375
+[2025-08-21 15:43:33.582834] Problem instance_1.pickle: start solve step: 242
+[2025-08-21 15:43:34.706613] Problem instance_1.pickle: Finished LNS step 242: obj_val = 4638.153772843135 in iteration time 1.1237678527832031
+[2025-08-21 15:43:34.706786] Problem instance_1.pickle: start solve step: 243
+[2025-08-21 15:43:35.633991] Problem instance_1.pickle: Finished LNS step 243: obj_val = 4638.153772843135 in iteration time 0.9271955490112305
+[2025-08-21 15:43:35.634166] Problem instance_1.pickle: start solve step: 244
+[2025-08-21 15:43:36.577974] Problem instance_1.pickle: Finished LNS step 244: obj_val = 4638.153772843135 in iteration time 0.9437952041625977
+[2025-08-21 15:43:36.578161] Problem instance_1.pickle: start solve step: 245
+[2025-08-21 15:43:37.517956] Problem instance_1.pickle: Finished LNS step 245: obj_val = 4638.153772843135 in iteration time 0.9397845268249512
+[2025-08-21 15:43:37.518123] Problem instance_1.pickle: start solve step: 246
+[2025-08-21 15:43:38.645241] Problem instance_1.pickle: Finished LNS step 246: obj_val = 4638.153772843135 in iteration time 1.1271076202392578
+[2025-08-21 15:43:38.645412] Problem instance_1.pickle: start solve step: 247
+[2025-08-21 15:43:39.581546] Problem instance_1.pickle: Finished LNS step 247: obj_val = 4638.153772843135 in iteration time 0.9361121654510498
+[2025-08-21 15:43:39.581706] Problem instance_1.pickle: start solve step: 248
+[2025-08-21 15:43:40.515704] Problem instance_1.pickle: Finished LNS step 248: obj_val = 4638.153772843135 in iteration time 0.9339878559112549
+[2025-08-21 15:43:40.515858] Problem instance_1.pickle: start solve step: 249
+[2025-08-21 15:43:41.654486] Problem instance_1.pickle: Finished LNS step 249: obj_val = 4638.153772843135 in iteration time 1.1386160850524902
+[2025-08-21 15:43:41.654659] Problem instance_1.pickle: start solve step: 250
+[2025-08-21 15:43:42.589531] Problem instance_1.pickle: Finished LNS step 250: obj_val = 4638.153772843135 in iteration time 0.9348599910736084
+[2025-08-21 15:43:42.589695] Problem instance_1.pickle: start solve step: 251
+[2025-08-21 15:43:43.702950] Problem instance_1.pickle: Finished LNS step 251: obj_val = 4638.153772843135 in iteration time 1.1132440567016602
+[2025-08-21 15:43:43.703120] Problem instance_1.pickle: start solve step: 252
+[2025-08-21 15:43:44.637641] Problem instance_1.pickle: Finished LNS step 252: obj_val = 4638.153772843135 in iteration time 0.9345109462738037
+[2025-08-21 15:43:44.637817] Problem instance_1.pickle: start solve step: 253
+[2025-08-21 15:43:45.560737] Problem instance_1.pickle: Finished LNS step 253: obj_val = 4638.153772843135 in iteration time 0.9229092597961426
+[2025-08-21 15:43:45.560893] Problem instance_1.pickle: start solve step: 254
+[2025-08-21 15:43:46.505964] Problem instance_1.pickle: Finished LNS step 254: obj_val = 4638.153772843135 in iteration time 0.9450583457946777
+[2025-08-21 15:43:46.506112] Problem instance_1.pickle: start solve step: 255
+[2025-08-21 15:43:47.624671] Problem instance_1.pickle: Finished LNS step 255: obj_val = 4638.153772843135 in iteration time 1.1185493469238281
+[2025-08-21 15:43:47.624834] Problem instance_1.pickle: start solve step: 256
+[2025-08-21 15:43:48.563938] Problem instance_1.pickle: Finished LNS step 256: obj_val = 4638.153772843135 in iteration time 0.939091682434082
+[2025-08-21 15:43:48.564108] Problem instance_1.pickle: start solve step: 257
+[2025-08-21 15:43:49.489976] Problem instance_1.pickle: Finished LNS step 257: obj_val = 4638.153772843135 in iteration time 0.9258573055267334
+[2025-08-21 15:43:49.490143] Problem instance_1.pickle: start solve step: 258
+[2025-08-21 15:43:50.618598] Problem instance_1.pickle: Finished LNS step 258: obj_val = 4638.153772843135 in iteration time 1.1284420490264893
+[2025-08-21 15:43:50.618793] Problem instance_1.pickle: start solve step: 259
+[2025-08-21 15:43:51.567318] Problem instance_1.pickle: Finished LNS step 259: obj_val = 4638.153772843135 in iteration time 0.9485146999359131
+[2025-08-21 15:43:51.567489] Problem instance_1.pickle: start solve step: 260
+[2025-08-21 15:43:52.498260] Problem instance_1.pickle: Finished LNS step 260: obj_val = 4638.153772843135 in iteration time 0.9307594299316406
+[2025-08-21 15:43:52.498423] Problem instance_1.pickle: start solve step: 261
+[2025-08-21 15:43:53.618718] Problem instance_1.pickle: Finished LNS step 261: obj_val = 4638.153772843135 in iteration time 1.1202845573425293
+[2025-08-21 15:43:53.618891] Problem instance_1.pickle: start solve step: 262
+[2025-08-21 15:43:54.546684] Problem instance_1.pickle: Finished LNS step 262: obj_val = 4638.153772843135 in iteration time 0.9277818202972412
+[2025-08-21 15:43:54.546855] Problem instance_1.pickle: start solve step: 263
+[2025-08-21 15:43:55.488104] Problem instance_1.pickle: Finished LNS step 263: obj_val = 4638.153772843135 in iteration time 0.9412386417388916
+[2025-08-21 15:43:55.488264] Problem instance_1.pickle: start solve step: 264
+[2025-08-21 15:43:56.605178] Problem instance_1.pickle: Finished LNS step 264: obj_val = 4638.153772843135 in iteration time 1.1169037818908691
+[2025-08-21 15:43:56.605336] Problem instance_1.pickle: start solve step: 265
+[2025-08-21 15:43:57.547565] Problem instance_1.pickle: Finished LNS step 265: obj_val = 4638.153772843135 in iteration time 0.9422190189361572
+[2025-08-21 15:43:57.547736] Problem instance_1.pickle: start solve step: 266
+[2025-08-21 15:43:58.479595] Problem instance_1.pickle: Finished LNS step 266: obj_val = 4638.153772843135 in iteration time 0.9318492412567139
+[2025-08-21 15:43:58.479768] Problem instance_1.pickle: start solve step: 267
+[2025-08-21 15:43:59.597782] Problem instance_1.pickle: Finished LNS step 267: obj_val = 4638.153772843135 in iteration time 1.1180028915405273
+[2025-08-21 15:43:59.597955] Problem instance_1.pickle: start solve step: 268
+[2025-08-21 15:44:00.533721] Problem instance_1.pickle: Finished LNS step 268: obj_val = 4638.153772843135 in iteration time 0.9357550144195557
+[2025-08-21 15:44:00.533890] Problem instance_1.pickle: start solve step: 269
+[2025-08-21 15:44:01.470046] Problem instance_1.pickle: Finished LNS step 269: obj_val = 4638.153772843135 in iteration time 0.9361448287963867
+[2025-08-21 15:44:01.470213] Problem instance_1.pickle: start solve step: 270
+[2025-08-21 15:44:02.585690] Problem instance_1.pickle: Finished LNS step 270: obj_val = 4638.153772843135 in iteration time 1.1154537200927734
+[2025-08-21 15:44:02.585873] Problem instance_1.pickle: start solve step: 271
+[2025-08-21 15:44:03.530993] Problem instance_1.pickle: Finished LNS step 271: obj_val = 4638.153772843135 in iteration time 0.9451079368591309
+[2025-08-21 15:44:03.531145] Problem instance_1.pickle: start solve step: 272
+[2025-08-21 15:44:04.642570] Problem instance_1.pickle: Finished LNS step 272: obj_val = 4638.153772843135 in iteration time 1.1114141941070557
+[2025-08-21 15:44:04.642742] Problem instance_1.pickle: start solve step: 273
+[2025-08-21 15:44:05.590196] Problem instance_1.pickle: Finished LNS step 273: obj_val = 4638.153772843135 in iteration time 0.9474427700042725
+[2025-08-21 15:44:05.590369] Problem instance_1.pickle: start solve step: 274
+[2025-08-21 15:44:06.529727] Problem instance_1.pickle: Finished LNS step 274: obj_val = 4638.153772843135 in iteration time 0.9393477439880371
+[2025-08-21 15:44:06.529892] Problem instance_1.pickle: start solve step: 275
+[2025-08-21 15:44:07.488990] Problem instance_1.pickle: Finished LNS step 275: obj_val = 4638.153772843135 in iteration time 0.9590864181518555
+[2025-08-21 15:44:07.489140] Problem instance_1.pickle: start solve step: 276
+[2025-08-21 15:44:08.615413] Problem instance_1.pickle: Finished LNS step 276: obj_val = 4638.153772843135 in iteration time 1.1262612342834473
+[2025-08-21 15:44:08.615591] Problem instance_1.pickle: start solve step: 277
+[2025-08-21 15:44:09.552977] Problem instance_1.pickle: Finished LNS step 277: obj_val = 4638.153772843135 in iteration time 0.9373750686645508
+[2025-08-21 15:44:09.553162] Problem instance_1.pickle: start solve step: 278
+[2025-08-21 15:44:10.490914] Problem instance_1.pickle: Finished LNS step 278: obj_val = 4638.153772843135 in iteration time 0.9377405643463135
+[2025-08-21 15:44:10.491096] Problem instance_1.pickle: start solve step: 279
+[2025-08-21 15:44:11.626780] Problem instance_1.pickle: Finished LNS step 279: obj_val = 4638.153772843135 in iteration time 1.1356737613677979
+[2025-08-21 15:44:11.626950] Problem instance_1.pickle: start solve step: 280
+[2025-08-21 15:44:12.568692] Problem instance_1.pickle: Finished LNS step 280: obj_val = 4638.153772843135 in iteration time 0.9417309761047363
+[2025-08-21 15:44:12.568844] Problem instance_1.pickle: start solve step: 281
+[2025-08-21 15:44:13.691303] Problem instance_1.pickle: Finished LNS step 281: obj_val = 4638.153772843135 in iteration time 1.122448205947876
+[2025-08-21 15:44:13.691471] Problem instance_1.pickle: start solve step: 282
+[2025-08-21 15:44:14.628967] Problem instance_1.pickle: Finished LNS step 282: obj_val = 4638.153772843135 in iteration time 0.9374842643737793
+[2025-08-21 15:44:14.629129] Problem instance_1.pickle: start solve step: 283
+[2025-08-21 15:44:15.563636] Problem instance_1.pickle: Finished LNS step 283: obj_val = 4638.153772843135 in iteration time 0.9344961643218994
+[2025-08-21 15:44:15.563824] Problem instance_1.pickle: start solve step: 284
+[2025-08-21 15:44:16.509915] Problem instance_1.pickle: Finished LNS step 284: obj_val = 4638.153772843135 in iteration time 0.9460799694061279
+[2025-08-21 15:44:16.510076] Problem instance_1.pickle: start solve step: 285
+[2025-08-21 15:44:17.641106] Problem instance_1.pickle: Finished LNS step 285: obj_val = 4638.153772843135 in iteration time 1.1310038566589355
+[2025-08-21 15:44:17.641262] Problem instance_1.pickle: start solve step: 286
+[2025-08-21 15:44:18.583833] Problem instance_1.pickle: Finished LNS step 286: obj_val = 4638.153772843135 in iteration time 0.9425597190856934
+[2025-08-21 15:44:18.584031] Problem instance_1.pickle: start solve step: 287
+[2025-08-21 15:44:19.515662] Problem instance_1.pickle: Finished LNS step 287: obj_val = 4638.153772843135 in iteration time 0.9316196441650391
+[2025-08-21 15:44:19.515839] Problem instance_1.pickle: start solve step: 288
+[2025-08-21 15:44:20.644846] Problem instance_1.pickle: Finished LNS step 288: obj_val = 4638.153772843135 in iteration time 1.1289963722229004
+[2025-08-21 15:44:20.645026] Problem instance_1.pickle: start solve step: 289
+[2025-08-21 15:44:21.584662] Problem instance_1.pickle: Finished LNS step 289: obj_val = 4638.153772843135 in iteration time 0.9396257400512695
+[2025-08-21 15:44:21.584846] Problem instance_1.pickle: start solve step: 290
+[2025-08-21 15:44:22.535119] Problem instance_1.pickle: Finished LNS step 290: obj_val = 4638.153772843135 in iteration time 0.9502630233764648
+[2025-08-21 15:44:22.535298] Problem instance_1.pickle: start solve step: 291
+[2025-08-21 15:44:23.651992] Problem instance_1.pickle: Finished LNS step 291: obj_val = 4638.153772843135 in iteration time 1.1166834831237793
+[2025-08-21 15:44:23.652170] Problem instance_1.pickle: start solve step: 292
+[2025-08-21 15:44:24.597204] Problem instance_1.pickle: Finished LNS step 292: obj_val = 4638.153772843135 in iteration time 0.9450235366821289
+[2025-08-21 15:44:24.597365] Problem instance_1.pickle: start solve step: 293
+[2025-08-21 15:44:25.521667] Problem instance_1.pickle: Finished LNS step 293: obj_val = 4638.153772843135 in iteration time 0.9242916107177734
+[2025-08-21 15:44:25.521838] Problem instance_1.pickle: start solve step: 294
+[2025-08-21 15:44:26.650844] Problem instance_1.pickle: Finished LNS step 294: obj_val = 4638.153772843135 in iteration time 1.1289961338043213
+[2025-08-21 15:44:26.651018] Problem instance_1.pickle: start solve step: 295
+[2025-08-21 15:44:27.583217] Problem instance_1.pickle: Finished LNS step 295: obj_val = 4638.153772843135 in iteration time 0.9321870803833008
+[2025-08-21 15:44:27.583388] Problem instance_1.pickle: start solve step: 296
+[2025-08-21 15:44:28.517535] Problem instance_1.pickle: Finished LNS step 296: obj_val = 4638.153772843135 in iteration time 0.9341220855712891
+[2025-08-21 15:44:28.517712] Problem instance_1.pickle: start solve step: 297
+[2025-08-21 15:44:29.632313] Problem instance_1.pickle: Finished LNS step 297: obj_val = 4638.153772843135 in iteration time 1.1145880222320557
+[2025-08-21 15:44:29.632480] Problem instance_1.pickle: start solve step: 298
+[2025-08-21 15:44:30.572738] Problem instance_1.pickle: Finished LNS step 298: obj_val = 4638.153772843135 in iteration time 0.9402451515197754
+[2025-08-21 15:44:30.572898] Problem instance_1.pickle: start solve step: 299
+[2025-08-21 15:44:31.507674] Problem instance_1.pickle: Finished LNS step 299: obj_val = 4638.153772843135 in iteration time 0.9347643852233887
+[2025-08-21 15:44:31.507829] Problem instance_1.pickle: start solve step: 300
+[2025-08-21 15:44:32.637564] Problem instance_1.pickle: Finished LNS step 300: obj_val = 4638.153772843135 in iteration time 1.1297240257263184
+[2025-08-21 15:44:32.637717] Problem instance_1.pickle: start solve step: 301
+[2025-08-21 15:44:33.572952] Problem instance_1.pickle: Finished LNS step 301: obj_val = 4638.153772843135 in iteration time 0.9352221488952637
+[2025-08-21 15:44:33.573109] Problem instance_1.pickle: start solve step: 302
+[2025-08-21 15:44:34.497980] Problem instance_1.pickle: Finished LNS step 302: obj_val = 4638.153772843135 in iteration time 0.9248590469360352
+[2025-08-21 15:44:34.498162] Problem instance_1.pickle: start solve step: 303
+[2025-08-21 15:44:35.612739] Problem instance_1.pickle: Finished LNS step 303: obj_val = 4638.153772843135 in iteration time 1.1145656108856201
+[2025-08-21 15:44:35.612916] Problem instance_1.pickle: start solve step: 304
+[2025-08-21 15:44:36.547501] Problem instance_1.pickle: Finished LNS step 304: obj_val = 4638.153772843135 in iteration time 0.9345731735229492
+[2025-08-21 15:44:36.547656] Problem instance_1.pickle: start solve step: 305
+[2025-08-21 15:44:37.543800] Problem instance_1.pickle: Finished LNS step 305: obj_val = 4638.153772843135 in iteration time 0.996131420135498
+[2025-08-21 15:44:37.543994] Problem instance_1.pickle: start solve step: 306
+[2025-08-21 15:44:38.675312] Problem instance_1.pickle: Finished LNS step 306: obj_val = 4638.153772843135 in iteration time 1.1313087940216064
+[2025-08-21 15:44:38.675481] Problem instance_1.pickle: start solve step: 307
+[2025-08-21 15:44:39.620970] Problem instance_1.pickle: Finished LNS step 307: obj_val = 4638.153772843135 in iteration time 0.9454782009124756
+[2025-08-21 15:44:39.621126] Problem instance_1.pickle: start solve step: 308
+[2025-08-21 15:44:40.550766] Problem instance_1.pickle: Finished LNS step 308: obj_val = 4638.153772843135 in iteration time 0.9296269416809082
+[2025-08-21 15:44:40.550931] Problem instance_1.pickle: start solve step: 309
+[2025-08-21 15:44:41.684704] Problem instance_1.pickle: Finished LNS step 309: obj_val = 4638.153772843135 in iteration time 1.1337621212005615
+[2025-08-21 15:44:41.684863] Problem instance_1.pickle: start solve step: 310
+[2025-08-21 15:44:42.625246] Problem instance_1.pickle: Finished LNS step 310: obj_val = 4638.153772843135 in iteration time 0.9403696060180664
+[2025-08-21 15:44:42.625417] Problem instance_1.pickle: start solve step: 311
+[2025-08-21 15:44:43.566233] Problem instance_1.pickle: Finished LNS step 311: obj_val = 4638.153772843135 in iteration time 0.9408056735992432
+[2025-08-21 15:44:43.566398] Problem instance_1.pickle: start solve step: 312
+[2025-08-21 15:44:44.683851] Problem instance_1.pickle: Finished LNS step 312: obj_val = 4638.153772843135 in iteration time 1.1174426078796387
+[2025-08-21 15:44:44.684053] Problem instance_1.pickle: start solve step: 313
+[2025-08-21 15:44:45.629344] Problem instance_1.pickle: Finished LNS step 313: obj_val = 4638.153772843135 in iteration time 0.9452812671661377
+[2025-08-21 15:44:45.629527] Problem instance_1.pickle: start solve step: 314
+[2025-08-21 15:44:46.573673] Problem instance_1.pickle: Finished LNS step 314: obj_val = 4638.153772843135 in iteration time 0.9441335201263428
+[2025-08-21 15:44:46.573840] Problem instance_1.pickle: start solve step: 315
+[2025-08-21 15:44:47.520224] Problem instance_1.pickle: Finished LNS step 315: obj_val = 4638.153772843135 in iteration time 0.9463729858398438
+[2025-08-21 15:44:47.520409] Problem instance_1.pickle: start solve step: 316
+[2025-08-21 15:44:48.653885] Problem instance_1.pickle: Finished LNS step 316: obj_val = 4638.153772843135 in iteration time 1.1334667205810547
+[2025-08-21 15:44:48.654045] Problem instance_1.pickle: start solve step: 317
+[2025-08-21 15:44:49.590524] Problem instance_1.pickle: Finished LNS step 317: obj_val = 4638.153772843135 in iteration time 0.9364681243896484
+[2025-08-21 15:44:49.590696] Problem instance_1.pickle: start solve step: 318
+[2025-08-21 15:44:50.521284] Problem instance_1.pickle: Finished LNS step 318: obj_val = 4638.153772843135 in iteration time 0.9305770397186279
+[2025-08-21 15:44:50.521444] Problem instance_1.pickle: start solve step: 319
+[2025-08-21 15:44:51.653341] Problem instance_1.pickle: Finished LNS step 319: obj_val = 4638.153772843135 in iteration time 1.1318857669830322
+[2025-08-21 15:44:51.653502] Problem instance_1.pickle: start solve step: 320
+[2025-08-21 15:44:52.602816] Problem instance_1.pickle: Finished LNS step 320: obj_val = 4638.153772843135 in iteration time 0.9493036270141602
+[2025-08-21 15:44:52.603012] Problem instance_1.pickle: start solve step: 321
+[2025-08-21 15:44:53.723220] Problem instance_1.pickle: Finished LNS step 321: obj_val = 4638.153772843135 in iteration time 1.1201984882354736
+[2025-08-21 15:44:53.723392] Problem instance_1.pickle: start solve step: 322
+[2025-08-21 15:44:54.647405] Problem instance_1.pickle: Finished LNS step 322: obj_val = 4638.153772843135 in iteration time 0.9240007400512695
+[2025-08-21 15:44:54.647583] Problem instance_1.pickle: start solve step: 323
+[2025-08-21 15:44:55.591705] Problem instance_1.pickle: Finished LNS step 323: obj_val = 4638.153772843135 in iteration time 0.9441013336181641
+[2025-08-21 15:44:55.591895] Problem instance_1.pickle: start solve step: 324
+[2025-08-21 15:44:56.526979] Problem instance_1.pickle: Finished LNS step 324: obj_val = 4638.153772843135 in iteration time 0.9350733757019043
+[2025-08-21 15:44:56.527130] Problem instance_1.pickle: start solve step: 325
+[2025-08-21 15:44:57.685421] Problem instance_1.pickle: Finished LNS step 325: obj_val = 4638.153772843135 in iteration time 1.158278465270996
+[2025-08-21 15:44:57.685590] Problem instance_1.pickle: start solve step: 326
+[2025-08-21 15:44:58.613042] Problem instance_1.pickle: Finished LNS step 326: obj_val = 4638.153772843135 in iteration time 0.9274418354034424
+[2025-08-21 15:44:58.613194] Problem instance_1.pickle: start solve step: 327
+[2025-08-21 15:44:59.728762] Problem instance_1.pickle: Finished LNS step 327: obj_val = 4638.153772843135 in iteration time 1.1155569553375244
+[2025-08-21 15:44:59.728913] Problem instance_1.pickle: start solve step: 328
+[2025-08-21 15:45:00.664567] Problem instance_1.pickle: Finished LNS step 328: obj_val = 4638.153772843135 in iteration time 0.935643196105957
+[2025-08-21 15:45:00.664719] Problem instance_1.pickle: start solve step: 329
+[2025-08-21 15:45:01.598391] Problem instance_1.pickle: Finished LNS step 329: obj_val = 4638.153772843135 in iteration time 0.9336607456207275
+[2025-08-21 15:45:01.598571] Problem instance_1.pickle: start solve step: 330
+[2025-08-21 15:45:02.728364] Problem instance_1.pickle: Finished LNS step 330: obj_val = 4638.153772843135 in iteration time 1.1297831535339355
+[2025-08-21 15:45:02.728534] Problem instance_1.pickle: start solve step: 331
+[2025-08-21 15:45:03.664122] Problem instance_1.pickle: Finished LNS step 331: obj_val = 4638.153772843135 in iteration time 0.9355759620666504
+[2025-08-21 15:45:03.664301] Problem instance_1.pickle: start solve step: 332
+[2025-08-21 15:45:04.608754] Problem instance_1.pickle: Finished LNS step 332: obj_val = 4638.153772843135 in iteration time 0.9444410800933838
+[2025-08-21 15:45:04.608921] Problem instance_1.pickle: start solve step: 333
+[2025-08-21 15:45:05.727726] Problem instance_1.pickle: Finished LNS step 333: obj_val = 4638.153772843135 in iteration time 1.1187942028045654
+[2025-08-21 15:45:05.727886] Problem instance_1.pickle: start solve step: 334
+[2025-08-21 15:45:06.674888] Problem instance_1.pickle: Finished LNS step 334: obj_val = 4638.153772843135 in iteration time 0.9469897747039795
+[2025-08-21 15:45:06.675052] Problem instance_1.pickle: start solve step: 335
+[2025-08-21 15:45:07.608395] Problem instance_1.pickle: Finished LNS step 335: obj_val = 4638.153772843135 in iteration time 0.9333310127258301
+[2025-08-21 15:45:07.608551] Problem instance_1.pickle: start solve step: 336
+[2025-08-21 15:45:08.546222] Problem instance_1.pickle: Finished LNS step 336: obj_val = 4638.153772843135 in iteration time 0.9376611709594727
+[2025-08-21 15:45:08.546393] Problem instance_1.pickle: start solve step: 337
+[2025-08-21 15:45:09.674235] Problem instance_1.pickle: Finished LNS step 337: obj_val = 4638.153772843135 in iteration time 1.127831220626831
+[2025-08-21 15:45:09.674386] Problem instance_1.pickle: start solve step: 338
+[2025-08-21 15:45:10.617119] Problem instance_1.pickle: Finished LNS step 338: obj_val = 4638.153772843135 in iteration time 0.9427218437194824
+[2025-08-21 15:45:10.617271] Problem instance_1.pickle: start solve step: 339
+[2025-08-21 15:45:11.554540] Problem instance_1.pickle: Finished LNS step 339: obj_val = 4638.153772843135 in iteration time 0.9372453689575195
+[2025-08-21 15:45:11.554738] Problem instance_1.pickle: start solve step: 340
+[2025-08-21 15:45:12.690520] Problem instance_1.pickle: Finished LNS step 340: obj_val = 4638.153772843135 in iteration time 1.1357715129852295
+[2025-08-21 15:45:12.690676] Problem instance_1.pickle: start solve step: 341
+[2025-08-21 15:45:13.619393] Problem instance_1.pickle: Finished LNS step 341: obj_val = 4638.153772843135 in iteration time 0.9287066459655762
+[2025-08-21 15:45:13.619589] Problem instance_1.pickle: start solve step: 342
+[2025-08-21 15:45:14.558984] Problem instance_1.pickle: Finished LNS step 342: obj_val = 4638.153772843135 in iteration time 0.9393837451934814
+[2025-08-21 15:45:14.559155] Problem instance_1.pickle: start solve step: 343
+[2025-08-21 15:45:15.671331] Problem instance_1.pickle: Finished LNS step 343: obj_val = 4638.153772843135 in iteration time 1.1121642589569092
+[2025-08-21 15:45:15.671499] Problem instance_1.pickle: start solve step: 344
+[2025-08-21 15:45:16.623980] Problem instance_1.pickle: Finished LNS step 344: obj_val = 4638.153772843135 in iteration time 0.9524691104888916
+[2025-08-21 15:45:16.624147] Problem instance_1.pickle: start solve step: 345
+[2025-08-21 15:45:17.562214] Problem instance_1.pickle: Finished LNS step 345: obj_val = 4638.153772843135 in iteration time 0.9380555152893066
+[2025-08-21 15:45:17.562370] Problem instance_1.pickle: start solve step: 346
+[2025-08-21 15:45:18.691444] Problem instance_1.pickle: Finished LNS step 346: obj_val = 4638.153772843135 in iteration time 1.1290626525878906
+[2025-08-21 15:45:18.691600] Problem instance_1.pickle: start solve step: 347
+[2025-08-21 15:45:19.623546] Problem instance_1.pickle: Finished LNS step 347: obj_val = 4638.153772843135 in iteration time 0.931934118270874
+[2025-08-21 15:45:19.623709] Problem instance_1.pickle: start solve step: 348
+[2025-08-21 15:45:20.552128] Problem instance_1.pickle: Finished LNS step 348: obj_val = 4638.153772843135 in iteration time 0.9284071922302246
+[2025-08-21 15:45:20.552322] Problem instance_1.pickle: start solve step: 349
+[2025-08-21 15:45:21.688804] Problem instance_1.pickle: Finished LNS step 349: obj_val = 4638.153772843135 in iteration time 1.1364705562591553
+[2025-08-21 15:45:21.688959] Problem instance_1.pickle: start solve step: 350
+[2025-08-21 15:45:22.626722] Problem instance_1.pickle: Finished LNS step 350: obj_val = 4638.153772843135 in iteration time 0.9377529621124268
+[2025-08-21 15:45:22.626872] Problem instance_1.pickle: start solve step: 351
+[2025-08-21 15:45:23.572329] Problem instance_1.pickle: Finished LNS step 351: obj_val = 4638.153772843135 in iteration time 0.9454457759857178
+[2025-08-21 15:45:23.572504] Problem instance_1.pickle: start solve step: 352
+[2025-08-21 15:45:24.679927] Problem instance_1.pickle: Finished LNS step 352: obj_val = 4638.153772843135 in iteration time 1.1074111461639404
+[2025-08-21 15:45:24.680104] Problem instance_1.pickle: start solve step: 353
+[2025-08-21 15:45:25.621886] Problem instance_1.pickle: Finished LNS step 353: obj_val = 4638.153772843135 in iteration time 0.9417712688446045
+[2025-08-21 15:45:25.622059] Problem instance_1.pickle: start solve step: 354
+[2025-08-21 15:45:26.575786] Problem instance_1.pickle: Finished LNS step 354: obj_val = 4638.153772843135 in iteration time 0.9537160396575928
+[2025-08-21 15:45:26.575960] Problem instance_1.pickle: start solve step: 355
+[2025-08-21 15:45:27.703454] Problem instance_1.pickle: Finished LNS step 355: obj_val = 4638.153772843135 in iteration time 1.1274843215942383
+[2025-08-21 15:45:27.703625] Problem instance_1.pickle: start solve step: 356
+[2025-08-21 15:45:28.638553] Problem instance_1.pickle: Finished LNS step 356: obj_val = 4638.153772843135 in iteration time 0.9349167346954346
+[2025-08-21 15:45:28.638725] Problem instance_1.pickle: start solve step: 357
+[2025-08-21 15:45:29.576168] Problem instance_1.pickle: Finished LNS step 357: obj_val = 4638.153772843135 in iteration time 0.9374325275421143
+[2025-08-21 15:45:29.576342] Problem instance_1.pickle: start solve step: 358
+[2025-08-21 15:45:30.695785] Problem instance_1.pickle: Finished LNS step 358: obj_val = 4638.153772843135 in iteration time 1.1194303035736084
+[2025-08-21 15:45:30.695969] Problem instance_1.pickle: start solve step: 359
+[2025-08-21 15:45:31.643607] Problem instance_1.pickle: Finished LNS step 359: obj_val = 4638.153772843135 in iteration time 0.947627067565918
+[2025-08-21 15:45:31.643776] Problem instance_1.pickle: start solve step: 360
+[2025-08-21 15:45:32.577147] Problem instance_1.pickle: Finished LNS step 360: obj_val = 4638.153772843135 in iteration time 0.9333603382110596
+[2025-08-21 15:45:32.577340] Problem instance_1.pickle: start solve step: 361
+[2025-08-21 15:45:33.708977] Problem instance_1.pickle: Finished LNS step 361: obj_val = 4638.153772843135 in iteration time 1.1316254138946533
+[2025-08-21 15:45:33.709147] Problem instance_1.pickle: start solve step: 362
+[2025-08-21 15:45:34.640796] Problem instance_1.pickle: Finished LNS step 362: obj_val = 4638.153772843135 in iteration time 0.9316380023956299
+[2025-08-21 15:45:34.640942] Problem instance_1.pickle: start solve step: 363
+[2025-08-21 15:45:35.585134] Problem instance_1.pickle: Finished LNS step 363: obj_val = 4638.153772843135 in iteration time 0.9441792964935303
+[2025-08-21 15:45:35.585310] Problem instance_1.pickle: start solve step: 364
+[2025-08-21 15:45:36.521989] Problem instance_1.pickle: Finished LNS step 364: obj_val = 4638.153772843135 in iteration time 0.9366683959960938
+[2025-08-21 15:45:36.522139] Problem instance_1.pickle: start solve step: 365
+[2025-08-21 15:45:37.662044] Problem instance_1.pickle: Finished LNS step 365: obj_val = 4638.153772843135 in iteration time 1.1398930549621582
+[2025-08-21 15:45:37.662221] Problem instance_1.pickle: start solve step: 366
+[2025-08-21 15:45:38.600784] Problem instance_1.pickle: Finished LNS step 366: obj_val = 4638.153772843135 in iteration time 0.9385507106781006
+[2025-08-21 15:45:38.600959] Problem instance_1.pickle: start solve step: 367
+[2025-08-21 15:45:39.543209] Problem instance_1.pickle: Finished LNS step 367: obj_val = 4638.153772843135 in iteration time 0.9422383308410645
+[2025-08-21 15:45:39.543375] Problem instance_1.pickle: start solve step: 368
+[2025-08-21 15:45:40.668084] Problem instance_1.pickle: Finished LNS step 368: obj_val = 4638.153772843135 in iteration time 1.1246984004974365
+[2025-08-21 15:45:40.668282] Problem instance_1.pickle: start solve step: 369
+[2025-08-21 15:45:41.616547] Problem instance_1.pickle: Finished LNS step 369: obj_val = 4638.153772843135 in iteration time 0.9482517242431641
+[2025-08-21 15:45:41.616730] Problem instance_1.pickle: start solve step: 370
+[2025-08-21 15:45:42.748100] Problem instance_1.pickle: Finished LNS step 370: obj_val = 4638.153772843135 in iteration time 1.1313602924346924
+[2025-08-21 15:45:42.748280] Problem instance_1.pickle: start solve step: 371
+[2025-08-21 15:45:43.284079] Problem instance_1.pickle: Finished LNS step 371: obj_val = 4638.153772843135 in iteration time 0.5357873439788818
+[2025-08-21 15:45:43.284303] Problem instance_1.pickle: initial solution obj = 5194.6199713718315, found in time 2.66s
+[2025-08-21 15:45:43.284456] Problem instance_1.pickle: best primal bound 4638.153772843135, found at time 7.03s, total time 360.30s

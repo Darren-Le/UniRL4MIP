@@ -1,0 +1,42 @@
+{
+    "generator": {
+        "num_samples": 3,
+        "mask_ratio": 0.01,
+        "batch_size": 30,
+        "num_workers": "${num_workers}"
+    },
+    "benchmarking": {
+        "num_workers": "${num_workers}",
+        "num_samples": 3
+    },
+    "meta_results": {
+        "distribution": {
+            "score": 0.4773636363636363,
+            "meta_results": {
+                "coef_dens": 0.0,
+                "var_degree_mean": 0.0,
+                "var_degree_std": 0.0,
+                "cons_degree_mean": 0.0,
+                "cons_degree_std": 0.792,
+                "lhs_mean": 1.0,
+                "lhs_std": 1.0,
+                "rhs_mean": 1.0,
+                "rhs_std": 1.0,
+                "clustering": 0.459,
+                "modularity": 0.0
+            }
+        },
+        "solving": {
+            "solving_time": {
+                "mean": 1.0933005809783936,
+                "mean_reference": 1.2775559902191163,
+                "mean_error": 0.14422491902614826
+            },
+            "num_nodes": {
+                "mean": 295.3333333333333,
+                "mean_reference": 270.6,
+                "mean_error": 0.09140182310914002
+            }
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    "setcover": {
+        "best_performance": 0.966447114944458,
+        "expression": "(((((inputs[:,8] + inputs[:,18]) * inputs[:,8]) + inputs[:,5]) - inputs[:,25]) / inputs[:,8])"
+    },
+    "indset": {
+        "best_performance": 0.993399977684021,
+        "expression": "(torch.pow(((torch.exp(inputs[:,35]) * inputs[:,18]) - inputs[:,38]), inputs[:,28]) / inputs[:,28])"
+    },
+    "cauctions": {
+        "best_performance": 0.9394141435623169,
+        "expression": "torch.exp((torch.pow(((inputs[:,18] + inputs[:,28]) - inputs[:,38]), inputs[:,28]) * inputs[:,28]))"
+    },
+    "facilities": {
+        "best_performance": 0.9855999946594238,
+        "expression": "(((((inputs[:,18] + inputs[:,8]) - inputs[:,38]) - inputs[:,28]) / inputs[:,8]) + inputs[:,28])"
+    }
+}

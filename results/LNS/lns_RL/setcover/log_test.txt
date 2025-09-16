@@ -1,0 +1,2215 @@
+Log file created or opened successfully.
+[2025-08-21 01:46:54.574769] Worker started for episode 0
+[2025-08-21 01:46:54.574881] Processing instance instance_1.lp
+[2025-08-21 01:46:54.575215] Testing instance: instance_1
+[2025-08-21 01:46:54.575275] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 01:46:54.575313] start_run: 13197514.227372792
+[2025-08-21 01:46:54.575345] seed: 2357136044
+[2025-08-21 01:46:54.623506] type: start, episode: 0, instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp, seed: 2357136044
+[2025-08-21 01:52:55.149832] Processing instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp ...
+[2025-08-21 01:52:55.150191] Num of integer variables: 1000
+[2025-08-21 01:52:55.150272] Solving MIP for init ...
+Log file created or opened successfully.
+[2025-08-21 12:20:54.935069] Worker started for episode 0
+[2025-08-21 12:20:54.935191] Processing instance instance_1.lp
+[2025-08-21 12:20:54.935529] Testing instance: instance_1
+[2025-08-21 12:20:54.935588] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 12:20:54.935628] start_run: 13235554.587686513
+[2025-08-21 12:20:54.935660] seed: 2357136044
+[2025-08-21 12:20:54.983668] type: start, episode: 0, instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp, seed: 2357136044
+[2025-08-21 12:26:55.445633] Processing instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp ...
+[2025-08-21 12:26:55.445919] Num of integer variables: 1000
+[2025-08-21 12:26:55.445979] Solving MIP for init ...
+Log file created or opened successfully.
+[2025-08-21 13:32:50.555262] Worker started for episode 0
+[2025-08-21 13:32:50.555366] Processing instance instance_1.lp
+[2025-08-21 13:32:50.555719] Testing instance: instance_1
+[2025-08-21 13:32:50.555780] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:32:50.555824] start_run: 13239870.207877005
+[2025-08-21 13:32:50.555861] seed: 2357136044
+[2025-08-21 13:32:50.602806] type: start, episode: 0, instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp, seed: 2357136044
+[2025-08-21 13:38:51.082377] Processing instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp ...
+[2025-08-21 13:38:51.082708] Num of integer variables: 1000
+[2025-08-21 13:38:51.082855] Solving MIP for init ...
+Log file created or opened successfully.
+[2025-08-21 13:45:30.666939] Worker started for episode 0
+[2025-08-21 13:45:30.667046] Processing instance instance_1.lp
+[2025-08-21 13:45:30.667383] Testing instance: instance_1
+[2025-08-21 13:45:30.667442] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:45:30.667480] start_run: 13240630.319540674
+[2025-08-21 13:45:30.667512] seed: 2357136044
+[2025-08-21 13:45:30.715453] type: start, episode: 0, instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp, seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 13:47:05.671018] Worker started for episode 0
+[2025-08-21 13:47:05.671118] Processing instance instance_1.lp
+[2025-08-21 13:47:05.671455] Testing instance: instance_1
+[2025-08-21 13:47:05.671520] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:47:05.671559] start_run: 13240725.323613407
+[2025-08-21 13:47:05.671591] seed: 2357136044
+[2025-08-21 13:47:05.718707] type: start, episode: 0, instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp, seed: 2357136044
+[2025-08-21 13:53:06.143918] Processing instance: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp ...
+[2025-08-21 13:53:06.144213] Num of integer variables: 1000
+[2025-08-21 13:53:06.144299] Solving MIP for init ...
+[2025-08-21 13:53:06.144333] /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp did not find initial solution
+Log file created or opened successfully.
+[2025-08-21 13:54:56.247490] Worker started for episode 0
+[2025-08-21 13:54:56.247612] Processing instance instance_1.lp
+[2025-08-21 13:54:56.247945] Testing instance: instance_1
+[2025-08-21 13:54:56.248001] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:54:56.248040] start_run: 13241195.900103332
+[2025-08-21 13:54:56.248071] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 13:56:00.887990] Worker started for episode 0
+[2025-08-21 13:56:00.888115] Processing instance instance_1.lp
+[2025-08-21 13:56:00.888505] Testing instance: instance_1
+[2025-08-21 13:56:00.888574] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:56:00.888619] start_run: 13241260.540662477
+[2025-08-21 13:56:00.888657] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 13:56:21.596399] Worker started for episode 0
+[2025-08-21 13:56:21.596531] Processing instance instance_1.lp
+[2025-08-21 13:56:21.596871] Testing instance: instance_1
+[2025-08-21 13:56:21.596932] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:56:21.596971] start_run: 13241281.24902948
+[2025-08-21 13:56:21.597003] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 13:59:39.557540] Worker started for episode 0
+[2025-08-21 13:59:39.557661] Processing instance instance_1.lp
+[2025-08-21 13:59:39.557998] Testing instance: instance_1
+[2025-08-21 13:59:39.558059] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 13:59:39.558097] start_run: 13241479.21015544
+[2025-08-21 13:59:39.558130] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:01:06.940813] Worker started for episode 0
+[2025-08-21 14:01:06.940934] Processing instance instance_1.lp
+[2025-08-21 14:01:06.941268] Testing instance: instance_1
+[2025-08-21 14:01:06.941329] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:01:06.941368] start_run: 13241566.593425818
+[2025-08-21 14:01:06.941399] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:01:34.556066] Worker started for episode 0
+[2025-08-21 14:01:34.556209] Processing instance instance_1.lp
+[2025-08-21 14:01:34.556626] Testing instance: instance_1
+[2025-08-21 14:01:34.556701] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:01:34.556753] start_run: 13241594.208783472
+[2025-08-21 14:01:34.556796] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:02:48.807512] Worker started for episode 0
+[2025-08-21 14:02:48.807622] Processing instance instance_1.lp
+[2025-08-21 14:02:48.807962] Testing instance: instance_1
+[2025-08-21 14:02:48.808022] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:02:48.808061] start_run: 13241668.460118974
+[2025-08-21 14:02:48.808093] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:03:55.479768] Worker started for episode 0
+[2025-08-21 14:03:55.479877] Processing instance instance_1.lp
+[2025-08-21 14:03:55.480241] Testing instance: instance_1
+[2025-08-21 14:03:55.480309] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:03:55.480352] start_run: 13241735.132398278
+[2025-08-21 14:03:55.480389] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:04:18.867361] Worker started for episode 0
+[2025-08-21 14:04:18.867472] Processing instance instance_1.lp
+[2025-08-21 14:04:18.867806] Testing instance: instance_1
+[2025-08-21 14:04:18.867868] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:04:18.867906] start_run: 13241758.51996384
+[2025-08-21 14:04:18.867938] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:05:46.673766] Worker started for episode 0
+[2025-08-21 14:05:46.673889] Processing instance instance_1.lp
+[2025-08-21 14:05:46.674210] Testing instance: instance_1
+[2025-08-21 14:05:46.674269] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:05:46.674317] start_run: 13241846.32636787
+[2025-08-21 14:05:46.674349] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:09:02.672065] Worker started for episode 0
+[2025-08-21 14:09:02.672184] Processing instance instance_1.lp
+[2025-08-21 14:09:02.672552] Testing instance: instance_1
+[2025-08-21 14:09:02.672607] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:09:02.672645] start_run: 13242042.324709827
+[2025-08-21 14:09:02.672676] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:10:00.465567] Worker started for episode 0
+[2025-08-21 14:10:00.465665] Processing instance instance_1.lp
+[2025-08-21 14:10:00.466004] Testing instance: instance_1
+[2025-08-21 14:10:00.466060] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:10:00.466100] start_run: 13242100.118161824
+[2025-08-21 14:10:00.466133] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:10:45.275967] Worker started for episode 0
+[2025-08-21 14:10:45.276066] Processing instance instance_1.lp
+[2025-08-21 14:10:45.276412] Testing instance: instance_1
+[2025-08-21 14:10:45.276470] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:10:45.276509] start_run: 13242144.928569656
+[2025-08-21 14:10:45.276541] seed: 2357136044
+[2025-08-21 14:10:54.295687] Problem instance_1: Finished LNS step 0: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5476787090301514
+[2025-08-21 14:10:56.910949] Problem instance_1: Finished LNS step 1: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6122779846191406
+[2025-08-21 14:10:59.511757] Problem instance_1: Finished LNS step 2: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5978305339813232
+[2025-08-21 14:11:02.173528] Problem instance_1: Finished LNS step 3: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.658709764480591
+[2025-08-21 14:11:04.756939] Problem instance_1: Finished LNS step 4: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.580653190612793
+[2025-08-21 14:11:07.333255] Problem instance_1: Finished LNS step 5: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5732696056365967
+[2025-08-21 14:11:09.968399] Problem instance_1: Finished LNS step 6: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6323368549346924
+Log file created or opened successfully.
+[2025-08-21 14:14:26.317687] Worker started for episode 0
+[2025-08-21 14:14:26.317808] Processing instance instance_1.lp
+[2025-08-21 14:14:26.318145] Testing instance: instance_1
+[2025-08-21 14:14:26.318204] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:14:26.318244] start_run: 13242365.97030302
+[2025-08-21 14:14:26.318276] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:20:45.693670] Worker started for episode 0
+[2025-08-21 14:20:45.693773] Processing instance instance_1.lp
+[2025-08-21 14:20:45.694113] Testing instance: instance_1
+[2025-08-21 14:20:45.694170] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:20:45.694210] start_run: 13242745.346270481
+[2025-08-21 14:20:45.694241] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:21:57.133826] Worker started for episode 0
+[2025-08-21 14:21:57.133955] Processing instance instance_1.lp
+[2025-08-21 14:21:57.134309] Testing instance: instance_1
+[2025-08-21 14:21:57.134379] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:21:57.134418] start_run: 13242816.786467118
+[2025-08-21 14:21:57.134450] seed: 2357136044
+Log file created or opened successfully.
+[2025-08-21 14:22:41.629591] Worker started for episode 0
+[2025-08-21 14:22:41.629705] Processing instance instance_1.lp
+[2025-08-21 14:22:41.630021] Testing instance: instance_1
+[2025-08-21 14:22:41.630075] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:22:41.630114] start_run: 13242861.282179205
+[2025-08-21 14:22:41.630146] seed: 2357136044
+[2025-08-21 14:22:48.072049] Problem instance_1: start_time_points: 5.462069272994995
+[2025-08-21 14:22:48.072461] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 14:22:48.072556] Problem instance_1: start solve step: 0
+[2025-08-21 14:22:50.680181] Problem instance_1: Finished LNS step 0: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6038637161254883
+[2025-08-21 14:22:50.680583] Problem instance_1: start solve step: 1
+[2025-08-21 14:22:53.252577] Problem instance_1: Finished LNS step 1: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.569361448287964
+[2025-08-21 14:22:53.252991] Problem instance_1: start solve step: 2
+[2025-08-21 14:22:55.895182] Problem instance_1: Finished LNS step 2: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.639446973800659
+[2025-08-21 14:22:55.895759] Problem instance_1: start solve step: 3
+[2025-08-21 14:22:58.493072] Problem instance_1: Finished LNS step 3: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5947000980377197
+[2025-08-21 14:22:58.493469] Problem instance_1: start solve step: 4
+[2025-08-21 14:23:01.051937] Problem instance_1: Finished LNS step 4: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5559442043304443
+[2025-08-21 14:23:01.052349] Problem instance_1: start solve step: 5
+[2025-08-21 14:23:03.730260] Problem instance_1: Finished LNS step 5: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6752917766571045
+[2025-08-21 14:23:03.730663] Problem instance_1: start solve step: 6
+[2025-08-21 14:23:06.315189] Problem instance_1: Finished LNS step 6: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5820066928863525
+[2025-08-21 14:23:06.315602] Problem instance_1: start solve step: 7
+[2025-08-21 14:23:08.892146] Problem instance_1: Finished LNS step 7: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5740208625793457
+[2025-08-21 14:23:08.892609] Problem instance_1: start solve step: 8
+[2025-08-21 14:23:11.481741] Problem instance_1: Finished LNS step 8: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5865845680236816
+[2025-08-21 14:23:11.482140] Problem instance_1: start solve step: 9
+[2025-08-21 14:23:14.079191] Problem instance_1: Finished LNS step 9: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.594546318054199
+[2025-08-21 14:23:14.079611] Problem instance_1: start solve step: 10
+[2025-08-21 14:23:16.724333] Problem instance_1: Finished LNS step 10: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.642155170440674
+[2025-08-21 14:23:16.724738] Problem instance_1: start solve step: 11
+[2025-08-21 14:23:19.335228] Problem instance_1: Finished LNS step 11: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6075003147125244
+[2025-08-21 14:23:19.335869] Problem instance_1: start solve step: 12
+[2025-08-21 14:23:21.939138] Problem instance_1: Finished LNS step 12: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6007769107818604
+[2025-08-21 14:23:21.939537] Problem instance_1: start solve step: 13
+[2025-08-21 14:23:24.578073] Problem instance_1: Finished LNS step 13: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.636265277862549
+[2025-08-21 14:23:24.578431] Problem instance_1: start solve step: 14
+[2025-08-21 14:23:27.157685] Problem instance_1: Finished LNS step 14: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.576981544494629
+[2025-08-21 14:23:27.158052] Problem instance_1: start solve step: 15
+[2025-08-21 14:23:29.762209] Problem instance_1: Finished LNS step 15: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6018733978271484
+[2025-08-21 14:23:29.762573] Problem instance_1: start solve step: 16
+[2025-08-21 14:23:32.342143] Problem instance_1: Finished LNS step 16: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5772597789764404
+[2025-08-21 14:23:32.342544] Problem instance_1: start solve step: 17
+[2025-08-21 14:23:34.943133] Problem instance_1: Finished LNS step 17: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.598361015319824
+[2025-08-21 14:23:34.943516] Problem instance_1: start solve step: 18
+[2025-08-21 14:23:37.514959] Problem instance_1: Finished LNS step 18: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5692343711853027
+[2025-08-21 14:23:37.515312] Problem instance_1: start solve step: 19
+[2025-08-21 14:23:40.124903] Problem instance_1: Finished LNS step 19: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6073644161224365
+[2025-08-21 14:23:40.125305] Problem instance_1: start solve step: 20
+[2025-08-21 14:23:42.739661] Problem instance_1: Finished LNS step 20: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.61203670501709
+[2025-08-21 14:23:42.740045] Problem instance_1: start solve step: 21
+[2025-08-21 14:23:45.356676] Problem instance_1: Finished LNS step 21: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.614204168319702
+[2025-08-21 14:23:45.357175] Problem instance_1: start solve step: 22
+[2025-08-21 14:23:48.025133] Problem instance_1: Finished LNS step 22: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.665581226348877
+[2025-08-21 14:23:48.025541] Problem instance_1: start solve step: 23
+[2025-08-21 14:23:50.646500] Problem instance_1: Finished LNS step 23: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.618703842163086
+[2025-08-21 14:23:50.646875] Problem instance_1: start solve step: 24
+[2025-08-21 14:23:53.288512] Problem instance_1: Finished LNS step 24: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.639418601989746
+[2025-08-21 14:23:53.288863] Problem instance_1: start solve step: 25
+[2025-08-21 14:23:55.878014] Problem instance_1: Finished LNS step 25: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5869319438934326
+[2025-08-21 14:23:55.878369] Problem instance_1: start solve step: 26
+[2025-08-21 14:23:58.454090] Problem instance_1: Finished LNS step 26: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5734362602233887
+[2025-08-21 14:23:58.454469] Problem instance_1: start solve step: 27
+[2025-08-21 14:24:01.073086] Problem instance_1: Finished LNS step 27: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.61637020111084
+[2025-08-21 14:24:01.073449] Problem instance_1: start solve step: 28
+[2025-08-21 14:24:03.666215] Problem instance_1: Finished LNS step 28: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5905590057373047
+[2025-08-21 14:24:03.666580] Problem instance_1: start solve step: 29
+[2025-08-21 14:24:06.265451] Problem instance_1: Finished LNS step 29: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5966806411743164
+[2025-08-21 14:24:06.265812] Problem instance_1: start solve step: 30
+[2025-08-21 14:24:08.860798] Problem instance_1: Finished LNS step 30: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5926995277404785
+[2025-08-21 14:24:08.861161] Problem instance_1: start solve step: 31
+[2025-08-21 14:24:11.480298] Problem instance_1: Finished LNS step 31: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.616832971572876
+[2025-08-21 14:24:11.480675] Problem instance_1: start solve step: 32
+[2025-08-21 14:24:14.068241] Problem instance_1: Finished LNS step 32: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.585110902786255
+[2025-08-21 14:24:14.068729] Problem instance_1: start solve step: 33
+[2025-08-21 14:24:16.623371] Problem instance_1: Finished LNS step 33: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.552258253097534
+[2025-08-21 14:24:16.623802] Problem instance_1: start solve step: 34
+[2025-08-21 14:24:19.267037] Problem instance_1: Finished LNS step 34: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.641018867492676
+[2025-08-21 14:24:19.267405] Problem instance_1: start solve step: 35
+[2025-08-21 14:24:21.897406] Problem instance_1: Finished LNS step 35: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.627434730529785
+[2025-08-21 14:24:21.897806] Problem instance_1: start solve step: 36
+[2025-08-21 14:24:24.508573] Problem instance_1: Finished LNS step 36: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6082236766815186
+[2025-08-21 14:24:24.508971] Problem instance_1: start solve step: 37
+[2025-08-21 14:24:27.124063] Problem instance_1: Finished LNS step 37: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6125528812408447
+[2025-08-21 14:24:27.124510] Problem instance_1: start solve step: 38
+[2025-08-21 14:24:29.717691] Problem instance_1: Finished LNS step 38: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5905864238739014
+[2025-08-21 14:24:29.718116] Problem instance_1: start solve step: 39
+[2025-08-21 14:24:32.376051] Problem instance_1: Finished LNS step 39: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.655425786972046
+[2025-08-21 14:24:32.376491] Problem instance_1: start solve step: 40
+[2025-08-21 14:24:34.992852] Problem instance_1: Finished LNS step 40: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6137919425964355
+[2025-08-21 14:24:34.993262] Problem instance_1: start solve step: 41
+[2025-08-21 14:24:37.630267] Problem instance_1: Finished LNS step 41: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6344783306121826
+[2025-08-21 14:24:37.630679] Problem instance_1: start solve step: 42
+[2025-08-21 14:24:40.201214] Problem instance_1: Finished LNS step 42: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.568035840988159
+[2025-08-21 14:24:40.201617] Problem instance_1: start solve step: 43
+[2025-08-21 14:24:42.799697] Problem instance_1: Finished LNS step 43: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5956060886383057
+[2025-08-21 14:24:42.800105] Problem instance_1: start solve step: 44
+[2025-08-21 14:24:45.409208] Problem instance_1: Finished LNS step 44: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.606522560119629
+[2025-08-21 14:24:45.409607] Problem instance_1: start solve step: 45
+[2025-08-21 14:24:47.974480] Problem instance_1: Finished LNS step 45: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.562164306640625
+[2025-08-21 14:24:47.975014] Problem instance_1: start solve step: 46
+[2025-08-21 14:24:50.579750] Problem instance_1: Finished LNS step 46: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6020565032958984
+[2025-08-21 14:24:50.580223] Problem instance_1: start solve step: 47
+[2025-08-21 14:24:53.213968] Problem instance_1: Finished LNS step 47: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.63122296333313
+[2025-08-21 14:24:53.214366] Problem instance_1: start solve step: 48
+[2025-08-21 14:24:55.797011] Problem instance_1: Finished LNS step 48: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5800862312316895
+[2025-08-21 14:24:55.797422] Problem instance_1: start solve step: 49
+[2025-08-21 14:24:58.351040] Problem instance_1: Finished LNS step 49: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5511233806610107
+[2025-08-21 14:24:58.351464] Problem instance_1: start solve step: 50
+[2025-08-21 14:25:00.965305] Problem instance_1: Finished LNS step 50: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.61151385307312
+[2025-08-21 14:25:00.965738] Problem instance_1: start solve step: 51
+[2025-08-21 14:25:03.535334] Problem instance_1: Finished LNS step 51: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.566688060760498
+[2025-08-21 14:25:03.535785] Problem instance_1: start solve step: 52
+[2025-08-21 14:25:06.155871] Problem instance_1: Finished LNS step 52: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.617601156234741
+[2025-08-21 14:25:06.156316] Problem instance_1: start solve step: 53
+[2025-08-21 14:25:08.689634] Problem instance_1: Finished LNS step 53: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5307042598724365
+[2025-08-21 14:25:08.690077] Problem instance_1: start solve step: 54
+[2025-08-21 14:25:11.247007] Problem instance_1: Finished LNS step 54: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5544190406799316
+[2025-08-21 14:25:11.247422] Problem instance_1: start solve step: 55
+[2025-08-21 14:25:13.778338] Problem instance_1: Finished LNS step 55: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5283775329589844
+[2025-08-21 14:25:13.778740] Problem instance_1: start solve step: 56
+[2025-08-21 14:25:16.360039] Problem instance_1: Finished LNS step 56: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.578819751739502
+[2025-08-21 14:25:16.360471] Problem instance_1: start solve step: 57
+[2025-08-21 14:25:18.944382] Problem instance_1: Finished LNS step 57: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.581427812576294
+[2025-08-21 14:25:18.944804] Problem instance_1: start solve step: 58
+[2025-08-21 14:25:21.495249] Problem instance_1: Finished LNS step 58: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5479884147644043
+[2025-08-21 14:25:21.495655] Problem instance_1: start solve step: 59
+[2025-08-21 14:25:24.079150] Problem instance_1: Finished LNS step 59: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.58100962638855
+[2025-08-21 14:25:24.079551] Problem instance_1: start solve step: 60
+[2025-08-21 14:25:26.646262] Problem instance_1: Finished LNS step 60: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.564126491546631
+[2025-08-21 14:25:26.646670] Problem instance_1: start solve step: 61
+[2025-08-21 14:25:29.212219] Problem instance_1: Finished LNS step 61: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5628437995910645
+[2025-08-21 14:25:29.212750] Problem instance_1: start solve step: 62
+[2025-08-21 14:25:31.788834] Problem instance_1: Finished LNS step 62: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5733907222747803
+[2025-08-21 14:25:31.789302] Problem instance_1: start solve step: 63
+[2025-08-21 14:25:34.298752] Problem instance_1: Finished LNS step 63: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.506953239440918
+[2025-08-21 14:25:34.299169] Problem instance_1: start solve step: 64
+[2025-08-21 14:25:36.831241] Problem instance_1: Finished LNS step 64: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.52958607673645
+[2025-08-21 14:25:36.831642] Problem instance_1: start solve step: 65
+[2025-08-21 14:25:39.441220] Problem instance_1: Finished LNS step 65: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6070241928100586
+[2025-08-21 14:25:39.441631] Problem instance_1: start solve step: 66
+[2025-08-21 14:25:42.044994] Problem instance_1: Finished LNS step 66: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.600829601287842
+[2025-08-21 14:25:42.045392] Problem instance_1: start solve step: 67
+[2025-08-21 14:25:44.655241] Problem instance_1: Finished LNS step 67: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.607377290725708
+[2025-08-21 14:25:44.655640] Problem instance_1: start solve step: 68
+[2025-08-21 14:25:47.293644] Problem instance_1: Finished LNS step 68: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6355090141296387
+[2025-08-21 14:25:47.294039] Problem instance_1: start solve step: 69
+[2025-08-21 14:25:49.906295] Problem instance_1: Finished LNS step 69: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.6096537113189697
+[2025-08-21 14:25:49.906729] Problem instance_1: start solve step: 70
+[2025-08-21 14:25:52.489506] Problem instance_1: Finished LNS step 70: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5802011489868164
+[2025-08-21 14:25:52.489902] Problem instance_1: start solve step: 71
+[2025-08-21 14:25:55.269936] Problem instance_1: Finished LNS step 71: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.777515172958374
+[2025-08-21 14:25:55.270330] Problem instance_1: start solve step: 72
+[2025-08-21 14:25:57.828474] Problem instance_1: Finished LNS step 72: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5556325912475586
+[2025-08-21 14:25:57.828873] Problem instance_1: start solve step: 73
+[2025-08-21 14:26:00.410886] Problem instance_1: Finished LNS step 73: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5795178413391113
+[2025-08-21 14:26:00.411303] Problem instance_1: start solve step: 74
+[2025-08-21 14:26:02.996954] Problem instance_1: Finished LNS step 74: obj_val = [{'variable_features': tensor([[0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        ...,
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.],
+        [0., 0., 0.,  ..., 0., 0., 0.]]), 'constraint_features': tensor([[ 1.,  0., 56.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 55.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 59.,  ...,  1.,  0.,  0.],
+        ...,
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 49.,  ...,  1.,  0.,  0.],
+        [ 1.,  0., 54.,  ...,  1.,  0.,  0.]]), 'edge_indices': tensor([[   0.,    0.,    0.,  ..., 4999., 4999., 4999.],
+        [   5.,   27.,   33.,  ...,  987.,  996.,  998.]]), 'edge_features': tensor([[1.],
+        [1.],
+        [1.],
+        ...,
+        [1.],
+        [1.],
+        [1.]])}] in iteration time 2.5830585956573486
+[2025-08-21 14:26:02.997419] Problem instance_1: initial solution obj = 2183.9999999999995, found in time 5.46s
+[2025-08-21 14:26:02.997555] Problem instance_1: best primal bound 542.0, found at time 8.07s, total time 200.38s
+Log file created or opened successfully.
+[2025-08-21 14:34:22.683005] Worker started for episode 0
+[2025-08-21 14:34:22.683129] Processing instance instance_1.lp
+[2025-08-21 14:34:22.683465] Testing instance: instance_1
+[2025-08-21 14:34:22.683525] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 14:34:22.683563] start_run: 13243562.335622853
+[2025-08-21 14:34:22.683595] seed: 2357136044
+[2025-08-21 14:34:29.167288] Problem instance_1: start_time_points: 5.50865912437439
+[2025-08-21 14:34:29.167800] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 14:34:29.167898] Problem instance_1: start solve step: 0
+[2025-08-21 14:34:31.707226] Problem instance_1: Finished LNS step 0: obj_val = [542.] in iteration time 2.5390138626098633
+[2025-08-21 14:34:31.707423] Problem instance_1: start solve step: 1
+[2025-08-21 14:34:34.295554] Problem instance_1: Finished LNS step 1: obj_val = [542.] in iteration time 2.5871946811676025
+[2025-08-21 14:34:34.295738] Problem instance_1: start solve step: 2
+[2025-08-21 14:34:36.893111] Problem instance_1: Finished LNS step 2: obj_val = [542.] in iteration time 2.595797538757324
+[2025-08-21 14:34:36.893609] Problem instance_1: start solve step: 3
+[2025-08-21 14:34:39.487506] Problem instance_1: Finished LNS step 3: obj_val = [542.] in iteration time 2.593622922897339
+[2025-08-21 14:34:39.487695] Problem instance_1: start solve step: 4
+[2025-08-21 14:34:42.113202] Problem instance_1: Finished LNS step 4: obj_val = [542.] in iteration time 2.6252281665802
+[2025-08-21 14:34:42.113374] Problem instance_1: start solve step: 5
+[2025-08-21 14:34:44.652144] Problem instance_1: Finished LNS step 5: obj_val = [542.] in iteration time 2.5385005474090576
+[2025-08-21 14:34:44.652356] Problem instance_1: start solve step: 6
+[2025-08-21 14:34:47.245525] Problem instance_1: Finished LNS step 6: obj_val = [542.] in iteration time 2.59287166595459
+[2025-08-21 14:34:47.245704] Problem instance_1: start solve step: 7
+[2025-08-21 14:34:49.791498] Problem instance_1: Finished LNS step 7: obj_val = [542.] in iteration time 2.545520782470703
+[2025-08-21 14:34:49.791671] Problem instance_1: start solve step: 8
+[2025-08-21 14:34:52.356063] Problem instance_1: Finished LNS step 8: obj_val = [542.] in iteration time 2.5641279220581055
+[2025-08-21 14:34:52.356222] Problem instance_1: start solve step: 9
+[2025-08-21 14:34:54.913765] Problem instance_1: Finished LNS step 9: obj_val = [542.] in iteration time 2.5572919845581055
+[2025-08-21 14:34:54.913931] Problem instance_1: start solve step: 10
+[2025-08-21 14:34:57.477030] Problem instance_1: Finished LNS step 10: obj_val = [542.] in iteration time 2.562736749649048
+[2025-08-21 14:34:57.477210] Problem instance_1: start solve step: 11
+[2025-08-21 14:35:00.050611] Problem instance_1: Finished LNS step 11: obj_val = [542.] in iteration time 2.573112964630127
+[2025-08-21 14:35:00.050802] Problem instance_1: start solve step: 12
+[2025-08-21 14:35:02.612011] Problem instance_1: Finished LNS step 12: obj_val = [542.] in iteration time 2.560952663421631
+[2025-08-21 14:35:02.612168] Problem instance_1: start solve step: 13
+[2025-08-21 14:35:05.194789] Problem instance_1: Finished LNS step 13: obj_val = [542.] in iteration time 2.5823614597320557
+[2025-08-21 14:35:05.194951] Problem instance_1: start solve step: 14
+[2025-08-21 14:35:07.758730] Problem instance_1: Finished LNS step 14: obj_val = [542.] in iteration time 2.5635359287261963
+[2025-08-21 14:35:07.758883] Problem instance_1: start solve step: 15
+[2025-08-21 14:35:10.375193] Problem instance_1: Finished LNS step 15: obj_val = [542.] in iteration time 2.616028070449829
+[2025-08-21 14:35:10.375372] Problem instance_1: start solve step: 16
+[2025-08-21 14:35:12.930267] Problem instance_1: Finished LNS step 16: obj_val = [542.] in iteration time 2.5546298027038574
+[2025-08-21 14:35:12.930423] Problem instance_1: start solve step: 17
+[2025-08-21 14:35:15.492498] Problem instance_1: Finished LNS step 17: obj_val = [542.] in iteration time 2.5618231296539307
+[2025-08-21 14:35:15.492653] Problem instance_1: start solve step: 18
+[2025-08-21 14:35:18.034803] Problem instance_1: Finished LNS step 18: obj_val = [542.] in iteration time 2.541898488998413
+[2025-08-21 14:35:18.034965] Problem instance_1: start solve step: 19
+[2025-08-21 14:35:20.597749] Problem instance_1: Finished LNS step 19: obj_val = [542.] in iteration time 2.562530755996704
+[2025-08-21 14:35:20.597907] Problem instance_1: start solve step: 20
+[2025-08-21 14:35:23.161904] Problem instance_1: Finished LNS step 20: obj_val = [542.] in iteration time 2.5636439323425293
+[2025-08-21 14:35:23.162075] Problem instance_1: start solve step: 21
+[2025-08-21 14:35:25.701854] Problem instance_1: Finished LNS step 21: obj_val = [542.] in iteration time 2.5394670963287354
+[2025-08-21 14:35:25.702048] Problem instance_1: start solve step: 22
+[2025-08-21 14:35:28.224017] Problem instance_1: Finished LNS step 22: obj_val = [542.] in iteration time 2.5216925144195557
+[2025-08-21 14:35:28.224191] Problem instance_1: start solve step: 23
+[2025-08-21 14:35:30.795235] Problem instance_1: Finished LNS step 23: obj_val = [542.] in iteration time 2.570722818374634
+[2025-08-21 14:35:30.795414] Problem instance_1: start solve step: 24
+[2025-08-21 14:35:33.324546] Problem instance_1: Finished LNS step 24: obj_val = [542.] in iteration time 2.52885365486145
+[2025-08-21 14:35:33.324722] Problem instance_1: start solve step: 25
+[2025-08-21 14:35:35.839794] Problem instance_1: Finished LNS step 25: obj_val = [542.] in iteration time 2.514756202697754
+[2025-08-21 14:35:35.839993] Problem instance_1: start solve step: 26
+[2025-08-21 14:35:38.400252] Problem instance_1: Finished LNS step 26: obj_val = [542.] in iteration time 2.5599477291107178
+[2025-08-21 14:35:38.400423] Problem instance_1: start solve step: 27
+[2025-08-21 14:35:40.932891] Problem instance_1: Finished LNS step 27: obj_val = [542.] in iteration time 2.5321922302246094
+[2025-08-21 14:35:40.933055] Problem instance_1: start solve step: 28
+[2025-08-21 14:35:43.531497] Problem instance_1: Finished LNS step 28: obj_val = [542.] in iteration time 2.598156452178955
+[2025-08-21 14:35:43.531695] Problem instance_1: start solve step: 29
+[2025-08-21 14:35:46.065840] Problem instance_1: Finished LNS step 29: obj_val = [542.] in iteration time 2.533867120742798
+[2025-08-21 14:35:46.066016] Problem instance_1: start solve step: 30
+[2025-08-21 14:35:48.622169] Problem instance_1: Finished LNS step 30: obj_val = [542.] in iteration time 2.5558526515960693
+[2025-08-21 14:35:48.622346] Problem instance_1: start solve step: 31
+[2025-08-21 14:35:51.179247] Problem instance_1: Finished LNS step 31: obj_val = [542.] in iteration time 2.556506872177124
+[2025-08-21 14:35:51.179438] Problem instance_1: start solve step: 32
+[2025-08-21 14:35:53.758069] Problem instance_1: Finished LNS step 32: obj_val = [542.] in iteration time 2.578303337097168
+[2025-08-21 14:35:53.758279] Problem instance_1: start solve step: 33
+[2025-08-21 14:35:56.360788] Problem instance_1: Finished LNS step 33: obj_val = [542.] in iteration time 2.6022307872772217
+[2025-08-21 14:35:56.360961] Problem instance_1: start solve step: 34
+[2025-08-21 14:35:58.917487] Problem instance_1: Finished LNS step 34: obj_val = [542.] in iteration time 2.556236505508423
+[2025-08-21 14:35:58.917667] Problem instance_1: start solve step: 35
+[2025-08-21 14:36:01.418261] Problem instance_1: Finished LNS step 35: obj_val = [542.] in iteration time 2.50030255317688
+[2025-08-21 14:36:01.418437] Problem instance_1: start solve step: 36
+[2025-08-21 14:36:03.962450] Problem instance_1: Finished LNS step 36: obj_val = [542.] in iteration time 2.5437445640563965
+[2025-08-21 14:36:03.962643] Problem instance_1: start solve step: 37
+[2025-08-21 14:36:06.502873] Problem instance_1: Finished LNS step 37: obj_val = [542.] in iteration time 2.5399117469787598
+[2025-08-21 14:36:06.503119] Problem instance_1: start solve step: 38
+[2025-08-21 14:36:09.052923] Problem instance_1: Finished LNS step 38: obj_val = [542.] in iteration time 2.549525260925293
+[2025-08-21 14:36:09.053100] Problem instance_1: start solve step: 39
+[2025-08-21 14:36:11.624732] Problem instance_1: Finished LNS step 39: obj_val = [542.] in iteration time 2.5713424682617188
+[2025-08-21 14:36:11.624905] Problem instance_1: start solve step: 40
+[2025-08-21 14:36:14.221427] Problem instance_1: Finished LNS step 40: obj_val = [542.] in iteration time 2.5962328910827637
+[2025-08-21 14:36:14.221595] Problem instance_1: start solve step: 41
+[2025-08-21 14:36:16.789108] Problem instance_1: Finished LNS step 41: obj_val = [542.] in iteration time 2.5672240257263184
+[2025-08-21 14:36:16.789281] Problem instance_1: start solve step: 42
+[2025-08-21 14:36:19.337985] Problem instance_1: Finished LNS step 42: obj_val = [542.] in iteration time 2.5484201908111572
+[2025-08-21 14:36:19.338161] Problem instance_1: start solve step: 43
+[2025-08-21 14:36:21.859575] Problem instance_1: Finished LNS step 43: obj_val = [542.] in iteration time 2.5210413932800293
+[2025-08-21 14:36:21.859766] Problem instance_1: start solve step: 44
+[2025-08-21 14:36:24.421592] Problem instance_1: Finished LNS step 44: obj_val = [542.] in iteration time 2.5615134239196777
+[2025-08-21 14:36:24.421795] Problem instance_1: start solve step: 45
+[2025-08-21 14:36:26.933949] Problem instance_1: Finished LNS step 45: obj_val = [542.] in iteration time 2.5118813514709473
+[2025-08-21 14:36:26.934138] Problem instance_1: start solve step: 46
+[2025-08-21 14:36:29.512245] Problem instance_1: Finished LNS step 46: obj_val = [542.] in iteration time 2.577791690826416
+[2025-08-21 14:36:29.512424] Problem instance_1: start solve step: 47
+[2025-08-21 14:36:32.072157] Problem instance_1: Finished LNS step 47: obj_val = [542.] in iteration time 2.5594494342803955
+[2025-08-21 14:36:32.072366] Problem instance_1: start solve step: 48
+[2025-08-21 14:36:34.671016] Problem instance_1: Finished LNS step 48: obj_val = [542.] in iteration time 2.598360300064087
+[2025-08-21 14:36:34.671193] Problem instance_1: start solve step: 49
+[2025-08-21 14:36:37.267626] Problem instance_1: Finished LNS step 49: obj_val = [542.] in iteration time 2.596153497695923
+[2025-08-21 14:36:37.267810] Problem instance_1: start solve step: 50
+[2025-08-21 14:36:39.858156] Problem instance_1: Finished LNS step 50: obj_val = [542.] in iteration time 2.5900752544403076
+[2025-08-21 14:36:39.858346] Problem instance_1: start solve step: 51
+[2025-08-21 14:36:42.399973] Problem instance_1: Finished LNS step 51: obj_val = [542.] in iteration time 2.5413269996643066
+[2025-08-21 14:36:42.400157] Problem instance_1: start solve step: 52
+[2025-08-21 14:36:44.977672] Problem instance_1: Finished LNS step 52: obj_val = [542.] in iteration time 2.5771732330322266
+[2025-08-21 14:36:44.977847] Problem instance_1: start solve step: 53
+[2025-08-21 14:36:47.526065] Problem instance_1: Finished LNS step 53: obj_val = [542.] in iteration time 2.547945499420166
+[2025-08-21 14:36:47.526231] Problem instance_1: start solve step: 54
+[2025-08-21 14:36:50.048422] Problem instance_1: Finished LNS step 54: obj_val = [542.] in iteration time 2.521892547607422
+[2025-08-21 14:36:50.048598] Problem instance_1: start solve step: 55
+[2025-08-21 14:36:52.643651] Problem instance_1: Finished LNS step 55: obj_val = [542.] in iteration time 2.594770908355713
+[2025-08-21 14:36:52.643830] Problem instance_1: start solve step: 56
+[2025-08-21 14:36:55.198104] Problem instance_1: Finished LNS step 56: obj_val = [542.] in iteration time 2.5540003776550293
+[2025-08-21 14:36:55.198281] Problem instance_1: start solve step: 57
+[2025-08-21 14:36:57.799888] Problem instance_1: Finished LNS step 57: obj_val = [542.] in iteration time 2.6013259887695312
+[2025-08-21 14:36:57.800074] Problem instance_1: start solve step: 58
+[2025-08-21 14:37:00.386955] Problem instance_1: Finished LNS step 58: obj_val = [542.] in iteration time 2.586604595184326
+[2025-08-21 14:37:00.387129] Problem instance_1: start solve step: 59
+[2025-08-21 14:37:02.919080] Problem instance_1: Finished LNS step 59: obj_val = [542.] in iteration time 2.5315780639648438
+[2025-08-21 14:37:02.919304] Problem instance_1: start solve step: 60
+[2025-08-21 14:37:05.496056] Problem instance_1: Finished LNS step 60: obj_val = [542.] in iteration time 2.5765016078948975
+[2025-08-21 14:37:05.496236] Problem instance_1: start solve step: 61
+[2025-08-21 14:37:08.044914] Problem instance_1: Finished LNS step 61: obj_val = [542.] in iteration time 2.5483744144439697
+[2025-08-21 14:37:08.045101] Problem instance_1: start solve step: 62
+[2025-08-21 14:37:10.634539] Problem instance_1: Finished LNS step 62: obj_val = [542.] in iteration time 2.58919358253479
+[2025-08-21 14:37:10.634707] Problem instance_1: start solve step: 63
+[2025-08-21 14:37:13.157275] Problem instance_1: Finished LNS step 63: obj_val = [542.] in iteration time 2.522320508956909
+[2025-08-21 14:37:13.157450] Problem instance_1: start solve step: 64
+[2025-08-21 14:37:15.765298] Problem instance_1: Finished LNS step 64: obj_val = [542.] in iteration time 2.6075973510742188
+[2025-08-21 14:37:15.765460] Problem instance_1: start solve step: 65
+[2025-08-21 14:37:18.281986] Problem instance_1: Finished LNS step 65: obj_val = [542.] in iteration time 2.5162746906280518
+[2025-08-21 14:37:18.282146] Problem instance_1: start solve step: 66
+[2025-08-21 14:37:20.842929] Problem instance_1: Finished LNS step 66: obj_val = [542.] in iteration time 2.5605409145355225
+[2025-08-21 14:37:20.843089] Problem instance_1: start solve step: 67
+[2025-08-21 14:37:23.358985] Problem instance_1: Finished LNS step 67: obj_val = [542.] in iteration time 2.5156338214874268
+[2025-08-21 14:37:23.359153] Problem instance_1: start solve step: 68
+[2025-08-21 14:37:25.938334] Problem instance_1: Finished LNS step 68: obj_val = [542.] in iteration time 2.578930616378784
+[2025-08-21 14:37:25.938484] Problem instance_1: start solve step: 69
+[2025-08-21 14:37:28.457945] Problem instance_1: Finished LNS step 69: obj_val = [542.] in iteration time 2.5191895961761475
+[2025-08-21 14:37:28.458125] Problem instance_1: start solve step: 70
+[2025-08-21 14:37:31.014681] Problem instance_1: Finished LNS step 70: obj_val = [542.] in iteration time 2.5563056468963623
+[2025-08-21 14:37:31.014845] Problem instance_1: start solve step: 71
+[2025-08-21 14:37:33.806865] Problem instance_1: Finished LNS step 71: obj_val = [542.] in iteration time 2.791759729385376
+[2025-08-21 14:37:33.807016] Problem instance_1: start solve step: 72
+[2025-08-21 14:37:36.383881] Problem instance_1: Finished LNS step 72: obj_val = [542.] in iteration time 2.5766189098358154
+[2025-08-21 14:37:36.384049] Problem instance_1: start solve step: 73
+[2025-08-21 14:37:38.974256] Problem instance_1: Finished LNS step 73: obj_val = [542.] in iteration time 2.5899393558502197
+[2025-08-21 14:37:38.974424] Problem instance_1: start solve step: 74
+[2025-08-21 14:37:41.491490] Problem instance_1: Finished LNS step 74: obj_val = [542.] in iteration time 2.5168213844299316
+[2025-08-21 14:37:41.491650] Problem instance_1: start solve step: 75
+[2025-08-21 14:37:44.025491] Problem instance_1: Finished LNS step 75: obj_val = [542.] in iteration time 2.5335912704467773
+[2025-08-21 14:37:44.025657] Problem instance_1: initial solution obj = 2183.9999999999995, found in time 5.51s
+[2025-08-21 14:37:44.025773] Problem instance_1: best primal bound 542.0, found at time 8.05s, total time 200.37s
+Log file created or opened successfully.
+[2025-08-21 15:01:05.300032] Worker started for episode 0
+[2025-08-21 15:01:05.300142] Processing instance instance_1.lp
+[2025-08-21 15:01:05.300519] Testing instance: instance_1
+[2025-08-21 15:01:05.300584] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 15:01:05.300629] start_run: 13245164.952676084
+[2025-08-21 15:01:05.300666] seed: 2357136044
+[2025-08-21 15:01:11.964020] Problem instance_1: start_time_points: 5.744599342346191
+[2025-08-21 15:01:11.964604] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 15:01:11.964696] Problem instance_1: start solve step: 0
+[2025-08-21 15:01:14.514787] Problem instance_1: Finished LNS step 0: obj_val = [542.] in iteration time 2.5498452186584473
+[2025-08-21 15:01:14.514946] Problem instance_1: start solve step: 1
+[2025-08-21 15:01:17.156156] Problem instance_1: Finished LNS step 1: obj_val = [542.] in iteration time 2.640916347503662
+[2025-08-21 15:01:17.156343] Problem instance_1: start solve step: 2
+[2025-08-21 15:01:19.744611] Problem instance_1: Finished LNS step 2: obj_val = [542.] in iteration time 2.5878398418426514
+[2025-08-21 15:01:19.744825] Problem instance_1: start solve step: 3
+[2025-08-21 15:01:22.350405] Problem instance_1: Finished LNS step 3: obj_val = [542.] in iteration time 2.605276107788086
+[2025-08-21 15:01:22.350573] Problem instance_1: start solve step: 4
+[2025-08-21 15:01:24.890921] Problem instance_1: Finished LNS step 4: obj_val = [542.] in iteration time 2.539940357208252
+[2025-08-21 15:01:24.891141] Problem instance_1: start solve step: 5
+Log file created or opened successfully.
+[2025-08-21 15:01:36.473725] Worker started for episode 0
+[2025-08-21 15:01:36.473842] Processing instance instance_1.lp
+[2025-08-21 15:01:36.474161] Testing instance: instance_1
+[2025-08-21 15:01:36.474218] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 15:01:36.474256] start_run: 13245196.126319444
+[2025-08-21 15:01:36.474288] seed: 2357136044
+[2025-08-21 15:01:43.039953] Problem instance_1: start_time_points: 5.619635343551636
+[2025-08-21 15:01:43.040561] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 15:01:43.040655] Problem instance_1: start solve step: 0
+[2025-08-21 15:01:45.660337] Problem instance_1: Finished LNS step 0: obj_val = [542.] in iteration time 2.619367837905884
+[2025-08-21 15:01:45.660504] Problem instance_1: start solve step: 1
+[2025-08-21 15:01:48.234718] Problem instance_1: Finished LNS step 1: obj_val = [542.] in iteration time 2.5739197731018066
+[2025-08-21 15:01:48.234890] Problem instance_1: start solve step: 2
+[2025-08-21 15:01:50.849129] Problem instance_1: Finished LNS step 2: obj_val = [542.] in iteration time 2.6137547492980957
+[2025-08-21 15:01:50.849374] Problem instance_1: start solve step: 3
+[2025-08-21 15:01:53.455143] Problem instance_1: Finished LNS step 3: obj_val = [542.] in iteration time 2.6054811477661133
+[2025-08-21 15:01:53.455305] Problem instance_1: start solve step: 4
+[2025-08-21 15:01:56.045997] Problem instance_1: Finished LNS step 4: obj_val = [542.] in iteration time 2.590411901473999
+[2025-08-21 15:01:56.046162] Problem instance_1: start solve step: 5
+[2025-08-21 15:01:58.642885] Problem instance_1: Finished LNS step 5: obj_val = [542.] in iteration time 2.59625244140625
+[2025-08-21 15:01:58.643128] Problem instance_1: start solve step: 6
+[2025-08-21 15:02:01.244303] Problem instance_1: Finished LNS step 6: obj_val = [542.] in iteration time 2.600821018218994
+[2025-08-21 15:02:01.244483] Problem instance_1: start solve step: 7
+[2025-08-21 15:02:03.875674] Problem instance_1: Finished LNS step 7: obj_val = [542.] in iteration time 2.6307451725006104
+[2025-08-21 15:02:03.875896] Problem instance_1: start solve step: 8
+[2025-08-21 15:02:06.488766] Problem instance_1: Finished LNS step 8: obj_val = [542.] in iteration time 2.612537145614624
+[2025-08-21 15:02:06.488937] Problem instance_1: start solve step: 9
+[2025-08-21 15:02:09.061196] Problem instance_1: Finished LNS step 9: obj_val = [542.] in iteration time 2.5718016624450684
+[2025-08-21 15:02:09.061418] Problem instance_1: start solve step: 10
+[2025-08-21 15:02:11.702928] Problem instance_1: Finished LNS step 10: obj_val = [542.] in iteration time 2.6411821842193604
+[2025-08-21 15:02:11.703120] Problem instance_1: start solve step: 11
+[2025-08-21 15:02:14.306936] Problem instance_1: Finished LNS step 11: obj_val = [542.] in iteration time 2.603501796722412
+[2025-08-21 15:02:14.307135] Problem instance_1: start solve step: 12
+[2025-08-21 15:02:16.925497] Problem instance_1: Finished LNS step 12: obj_val = [542.] in iteration time 2.617884397506714
+[2025-08-21 15:02:16.925733] Problem instance_1: start solve step: 13
+[2025-08-21 15:02:19.547294] Problem instance_1: Finished LNS step 13: obj_val = [542.] in iteration time 2.6212215423583984
+[2025-08-21 15:02:19.547470] Problem instance_1: start solve step: 14
+[2025-08-21 15:02:22.153128] Problem instance_1: Finished LNS step 14: obj_val = [542.] in iteration time 2.605370044708252
+[2025-08-21 15:02:22.153299] Problem instance_1: start solve step: 15
+[2025-08-21 15:02:24.817902] Problem instance_1: Finished LNS step 15: obj_val = [542.] in iteration time 2.6641595363616943
+[2025-08-21 15:02:24.818155] Problem instance_1: start solve step: 16
+Log file created or opened successfully.
+[2025-08-21 15:04:02.942438] Worker started for episode 0
+[2025-08-21 15:04:02.942556] Processing instance instance_1.lp
+[2025-08-21 15:04:02.942867] Testing instance: instance_1
+[2025-08-21 15:04:02.942923] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 15:04:02.942978] start_run: 13245342.595024902
+[2025-08-21 15:04:02.943010] seed: 2357136044
+[2025-08-21 15:04:09.319424] Problem instance_1: start_time_points: 5.437817811965942
+[2025-08-21 15:04:09.319831] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 15:04:09.319917] Problem instance_1: start solve step: 0
+[2025-08-21 15:04:11.924397] Problem instance_1: Finished LNS step 0: obj_val = [542.] in iteration time 2.604168653488159
+[2025-08-21 15:04:11.924569] Problem instance_1: start solve step: 1
+[2025-08-21 15:04:14.457219] Problem instance_1: Finished LNS step 1: obj_val = [542.] in iteration time 2.532338857650757
+[2025-08-21 15:04:14.457416] Problem instance_1: start solve step: 2
+[2025-08-21 15:04:17.066216] Problem instance_1: Finished LNS step 2: obj_val = [542.] in iteration time 2.608163833618164
+[2025-08-21 15:04:17.066461] Problem instance_1: start solve step: 3
+[2025-08-21 15:04:19.657091] Problem instance_1: Finished LNS step 3: obj_val = [542.] in iteration time 2.5903310775756836
+[2025-08-21 15:04:19.657286] Problem instance_1: start solve step: 4
+[2025-08-21 15:04:22.223052] Problem instance_1: Finished LNS step 4: obj_val = [542.] in iteration time 2.5653765201568604
+[2025-08-21 15:04:22.223236] Problem instance_1: start solve step: 5
+[2025-08-21 15:04:24.773749] Problem instance_1: Finished LNS step 5: obj_val = [542.] in iteration time 2.5502190589904785
+[2025-08-21 15:04:24.773943] Problem instance_1: start solve step: 6
+[2025-08-21 15:04:27.316070] Problem instance_1: Finished LNS step 6: obj_val = [542.] in iteration time 2.54176926612854
+[2025-08-21 15:04:27.316291] Problem instance_1: start solve step: 7
+[2025-08-21 15:04:29.823776] Problem instance_1: Finished LNS step 7: obj_val = [542.] in iteration time 2.5071847438812256
+[2025-08-21 15:04:29.823985] Problem instance_1: start solve step: 8
+[2025-08-21 15:04:32.386252] Problem instance_1: Finished LNS step 8: obj_val = [542.] in iteration time 2.561934232711792
+[2025-08-21 15:04:32.386444] Problem instance_1: start solve step: 9
+[2025-08-21 15:04:34.946679] Problem instance_1: Finished LNS step 9: obj_val = [542.] in iteration time 2.559922695159912
+[2025-08-21 15:04:34.946873] Problem instance_1: start solve step: 10
+[2025-08-21 15:04:37.472803] Problem instance_1: Finished LNS step 10: obj_val = [542.] in iteration time 2.525529146194458
+[2025-08-21 15:04:37.472991] Problem instance_1: start solve step: 11
+[2025-08-21 15:04:40.036374] Problem instance_1: Finished LNS step 11: obj_val = [542.] in iteration time 2.5630569458007812
+[2025-08-21 15:04:40.036571] Problem instance_1: start solve step: 12
+[2025-08-21 15:04:42.623281] Problem instance_1: Finished LNS step 12: obj_val = [542.] in iteration time 2.5862107276916504
+[2025-08-21 15:04:42.623508] Problem instance_1: start solve step: 13
+Log file created or opened successfully.
+[2025-08-21 15:04:53.669715] Worker started for episode 0
+[2025-08-21 15:04:53.669836] Processing instance instance_1.lp
+[2025-08-21 15:04:53.670139] Testing instance: instance_1
+[2025-08-21 15:04:53.670193] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 15:04:53.670232] start_run: 13245393.322296713
+[2025-08-21 15:04:53.670263] seed: 2357136044
+[2025-08-21 15:05:00.139450] Problem instance_1: start_time_points: 5.515594482421875
+[2025-08-21 15:05:00.139838] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 15:05:00.139925] Problem instance_1: start solve step: 0
+[2025-08-21 15:05:02.762274] Problem instance_1: Finished LNS step 0: obj_val = [542.] in iteration time 2.6220791339874268
+[2025-08-21 15:05:02.762469] Problem instance_1: start solve step: 1
+[2025-08-21 15:05:05.295446] Problem instance_1: Finished LNS step 1: obj_val = [542.] in iteration time 2.5326504707336426
+[2025-08-21 15:05:05.295645] Problem instance_1: start solve step: 2
+[2025-08-21 15:05:07.862674] Problem instance_1: Finished LNS step 2: obj_val = [542.] in iteration time 2.5664751529693604
+[2025-08-21 15:05:07.862923] Problem instance_1: start solve step: 3
+[2025-08-21 15:05:10.458801] Problem instance_1: Finished LNS step 3: obj_val = [542.] in iteration time 2.595602035522461
+[2025-08-21 15:05:10.458997] Problem instance_1: start solve step: 4
+[2025-08-21 15:05:13.070835] Problem instance_1: Finished LNS step 4: obj_val = [542.] in iteration time 2.6115059852600098
+[2025-08-21 15:05:13.071038] Problem instance_1: start solve step: 5
+[2025-08-21 15:05:15.644515] Problem instance_1: Finished LNS step 5: obj_val = [542.] in iteration time 2.573202133178711
+[2025-08-21 15:05:15.644708] Problem instance_1: start solve step: 6
+[2025-08-21 15:05:18.146365] Problem instance_1: Finished LNS step 6: obj_val = [542.] in iteration time 2.501298189163208
+[2025-08-21 15:05:18.146558] Problem instance_1: start solve step: 7
+[2025-08-21 15:05:20.749140] Problem instance_1: Finished LNS step 7: obj_val = [542.] in iteration time 2.602271318435669
+[2025-08-21 15:05:20.749352] Problem instance_1: start solve step: 8
+[2025-08-21 15:05:23.294247] Problem instance_1: Finished LNS step 8: obj_val = [542.] in iteration time 2.5446197986602783
+[2025-08-21 15:05:23.294441] Problem instance_1: start solve step: 9
+Log file created or opened successfully.
+Log file created or opened successfully.
+[2025-08-21 15:05:43.238945] Worker started for episode 0
+[2025-08-21 15:05:43.239075] Processing instance instance_1.lp
+[2025-08-21 15:05:43.239417] Testing instance: instance_1
+[2025-08-21 15:05:43.239477] Instance path: /workspace/data/instances/lns_RL/setcover/small_test/instance_1.lp
+[2025-08-21 15:05:43.239517] start_run: 13245442.89157415
+[2025-08-21 15:05:43.239549] seed: 2357136044
+[2025-08-21 15:05:49.984904] Problem instance_1: start_time_points: 5.74913763999939
+[2025-08-21 15:05:49.985505] Problem instance_1: start_primal_bounds: [2184.]
+[2025-08-21 15:05:49.985592] Problem instance_1: start solve step: 0
+[2025-08-21 15:05:52.640151] Problem instance_1: Finished LNS step 0: obj_val = [542.] in iteration time 2.65377140045166
+[2025-08-21 15:05:52.640481] Problem instance_1: start solve step: 1
+[2025-08-21 15:05:55.236466] Problem instance_1: Finished LNS step 1: obj_val = [542.] in iteration time 2.595461130142212
+[2025-08-21 15:05:55.236738] Problem instance_1: start solve step: 2
+[2025-08-21 15:05:57.905720] Problem instance_1: Finished LNS step 2: obj_val = [542.] in iteration time 2.6686456203460693
+[2025-08-21 15:05:57.905938] Problem instance_1: start solve step: 3
+[2025-08-21 15:06:00.487137] Problem instance_1: Finished LNS step 3: obj_val = [542.] in iteration time 2.5807178020477295
+[2025-08-21 15:06:00.487424] Problem instance_1: start solve step: 4
+[2025-08-21 15:06:03.095122] Problem instance_1: Finished LNS step 4: obj_val = [542.] in iteration time 2.607217788696289
+[2025-08-21 15:06:03.095321] Problem instance_1: start solve step: 5
+[2025-08-21 15:06:05.706140] Problem instance_1: Finished LNS step 5: obj_val = [542.] in iteration time 2.61047101020813
+[2025-08-21 15:06:05.706353] Problem instance_1: start solve step: 6
+[2025-08-21 15:06:08.248228] Problem instance_1: Finished LNS step 6: obj_val = [542.] in iteration time 2.541539192199707
+[2025-08-21 15:06:08.248444] Problem instance_1: start solve step: 7
+[2025-08-21 15:06:10.818360] Problem instance_1: Finished LNS step 7: obj_val = [542.] in iteration time 2.5694820880889893
+[2025-08-21 15:06:10.818625] Problem instance_1: start solve step: 8
+[2025-08-21 15:06:13.471644] Problem instance_1: Finished LNS step 8: obj_val = [542.] in iteration time 2.6526317596435547
+[2025-08-21 15:06:13.471817] Problem instance_1: start solve step: 9
+[2025-08-21 15:06:16.054422] Problem instance_1: Finished LNS step 9: obj_val = [542.] in iteration time 2.582310438156128
+[2025-08-21 15:06:16.054593] Problem instance_1: start solve step: 10
+[2025-08-21 15:06:18.656621] Problem instance_1: Finished LNS step 10: obj_val = [542.] in iteration time 2.601573944091797
+[2025-08-21 15:06:18.656833] Problem instance_1: start solve step: 11
+[2025-08-21 15:06:21.203961] Problem instance_1: Finished LNS step 11: obj_val = [542.] in iteration time 2.546726703643799
+[2025-08-21 15:06:21.204160] Problem instance_1: start solve step: 12

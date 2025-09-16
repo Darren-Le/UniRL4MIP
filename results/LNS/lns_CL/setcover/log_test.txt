@@ -1,0 +1,213 @@
+Log file created or opened successfully.
+[2025-08-20 11:21:54.155701] Worker started for episode 0
+[2025-08-20 11:21:54.155821] Processing instance instance_1.lp
+[2025-08-20 11:21:54.156338] Testing instance: instance_1
+[2025-08-20 11:21:54.156399] Instance path: /workspace/data/instances/lns_CL/setcover/small_test/instance_1.lp
+[2025-08-20 11:21:54.156445] start_run: 13145613.808495551
+[2025-08-20 11:21:54.156481] seed: 2357136044
+[2025-08-20 11:21:54.348735] type: start, episode: 0, instance: /workspace/data/instances/lns_CL/setcover/small_test/instance_1.lp, seed: 2357136044
+[2025-08-20 11:22:42.219426] step 47 repair variables in time 120.00859840214252
+[2025-08-20 11:22:42.219721] step 47 repair variables in solving time 120.00059
+[2025-08-20 11:22:42.219775] No improvement. Adjusted neighborhood_size: 213, greedy: True
+[2025-08-20 11:22:42.219828] Problem instance_1: Finished LNS step 47: obj_val = 170.0 in iteration time 126.87721173837781
+[2025-08-20 11:22:42.219873] Problem instance_1: start solve step: 48
+[2025-08-20 11:22:49.084535] num of variables selected by ML: 217 in time 6.850156197324395
+[2025-08-20 11:22:49.214975] Solving sub MIP ...
+[2025-08-20 11:24:49.223062] step 48 repair variables in time 120.00776821374893
+[2025-08-20 11:24:49.223354] step 48 repair variables in solving time 120.000651
+[2025-08-20 11:24:49.223416] No improvement. Adjusted neighborhood_size: 217, greedy: True
+[2025-08-20 11:24:49.223467] Problem instance_1: Finished LNS step 48: obj_val = 170.0 in iteration time 127.00355821475387
+[2025-08-20 11:24:49.223533] Problem instance_1: start solve step: 49
+[2025-08-20 11:24:56.135964] num of variables selected by ML: 221 in time 6.900735631585121
+[2025-08-20 11:24:56.266445] Solving sub MIP ...
+[2025-08-20 11:26:56.275090] step 49 repair variables in time 120.00806898064911
+[2025-08-20 11:26:56.275403] step 49 repair variables in solving time 120.001017
+[2025-08-20 11:26:56.275473] No improvement. Adjusted neighborhood_size: 221, greedy: True
+[2025-08-20 11:26:56.275535] Problem instance_1: Finished LNS step 49: obj_val = 170.0 in iteration time 127.05196260847151
+[2025-08-20 11:26:56.275594] Problem instance_1: initial solution obj = 185.99999999999977, found in time 10.03s
+[2025-08-20 11:26:56.275814] Problem instance_1: best primal bound 185.99999999999977, found at time 10.03s, total time 3482.33s
+[2025-08-20 11:26:56.275974] type: done, episode: 0, instance: /workspace/data/instances/lns_CL/setcover/small_test/instance_1.lp, seed: 2357136044, time: 3970.6472706962377, time_points: [10.0333586987108, 17.1046858523041, 24.619174556806684, 32.57286651059985, 39.43677858449519, 46.125712022185326, 52.87467372044921, 59.945518758147955, 66.54314105398953, 73.29912902228534, 80.32637450098991, 87.21448964998126, 94.64680712297559, 101.91258252970874, 109.98511274717748, 117.93991962261498, 125.3553711567074, 133.23852966539562, 141.81372012384236, 150.42353988438845, 160.80349248833954, 176.7224386446178, 194.96811018325388, 243.2386266272515, 323.3233348727226, 449.6932181529701, 576.1363370455801, 702.691094238311, 829.0575801450759, 955.2966626100242, 1081.5925884936005, 1207.8103664293885, 1333.9213277287781, 1460.1917743142694, 1586.5186188388616, 1712.6574239097536, 1838.7818261757493, 1964.9632813185453, 2091.1250126585364, 2217.3254604823887, 2343.5059659071267, 2469.7858536485583, 2596.0553056560457, 2722.285438293591, 2848.928756739944, 2975.4868422392756, 3101.987894896418, 3228.452358914539, 3355.329570652917, 3482.333128867671], primal_bound: [185.99999999999977, 182.0, 182.0, 182.0, 182.0, 182.0, 182.0, 179.0, 179.0, 179.0, 179.0, 179.0, 178.0, 178.0, 177.0, 177.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 173.0, 173.0, 171.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0, 170.0]
+[2025-08-20 11:27:55.007588] Processing instance: /workspace/data/instances/lns_CL/setcover/small_test/instance_1.lp ...
+[2025-08-20 11:27:55.007852] Num of integer variables: 4000
+[2025-08-20 11:28:05.025482] Solving MIP for init ...
+[2025-08-20 11:28:05.025649] Problem instance_1 initial solution obj = 185.99999999999977, found in time 10.017537485808134
+[2025-08-20 11:28:05.300168] Checkpoint /workspace/models/lns_CL/setcover/model_setcover_feat2_nt_xent/neural_LNS_setcover_feat2_gat.pt_best loaded successfully.
+[2025-08-20 11:28:05.304623] gat will run test on cuda:6 device
+[2025-08-20 11:28:05.304725] Start LNS iteration ...
+[2025-08-20 11:28:05.304781] Solving steps limit: 3000
+[2025-08-20 11:28:05.304829] Original Neighborhood size: 100
+[2025-08-20 11:28:05.304898] Problem instance_1: start_time_points: 10.017537485808134
+[2025-08-20 11:28:05.304946] Problem instance_1: start_primal_bounds: 185.99999999999977
+[2025-08-20 11:28:05.304991] Problem instance_1: start solve step: 0
+[2025-08-20 11:28:11.539413] num of variables selected by ML: 100 in time 6.224484732374549
+[2025-08-20 11:28:11.594242] Solving sub MIP ...
+[2025-08-20 11:28:12.177645] step 0 repair variables in time 0.583225067704916
+[2025-08-20 11:28:12.177824] step 0 repair variables in solving time 0.571554
+[2025-08-20 11:28:12.181022] Problem instance_1: Finished LNS step 0: obj_val = 182.0 in iteration time 6.875979667529464
+[2025-08-20 11:28:12.181131] Problem instance_1: start solve step: 1
+[2025-08-20 11:28:18.156242] num of variables selected by ML: 100 in time 5.965174932032824
+[2025-08-20 11:28:18.234285] Solving sub MIP ...
+[2025-08-20 11:28:18.738417] step 1 repair variables in time 0.5038618631660938
+[2025-08-20 11:28:18.738573] step 1 repair variables in solving time 0.49116
+[2025-08-20 11:28:18.738622] No improvement. Adjusted neighborhood_size: 100, greedy: True
+[2025-08-20 11:28:18.738666] Problem instance_1: Finished LNS step 1: obj_val = 182.0 in iteration time 6.557488966733217
+[2025-08-20 11:28:18.738706] Problem instance_1: start solve step: 2
+[2025-08-20 11:28:24.558747] num of variables selected by ML: 102 in time 5.809878287836909
+[2025-08-20 11:28:24.634653] Solving sub MIP ...
+[2025-08-20 11:28:25.141573] step 2 repair variables in time 0.5066388882696629
+[2025-08-20 11:28:25.141734] step 2 repair variables in solving time 0.49449899999999997
+[2025-08-20 11:28:25.141776] No improvement. Adjusted neighborhood_size: 102, greedy: True
+[2025-08-20 11:28:25.141817] Problem instance_1: Finished LNS step 2: obj_val = 182.0 in iteration time 6.403077162802219
+[2025-08-20 11:28:25.141854] Problem instance_1: start solve step: 3
+[2025-08-20 11:28:30.906279] num of variables selected by ML: 104 in time 5.754215585067868
+[2025-08-20 11:28:30.979600] Solving sub MIP ...
+[2025-08-20 11:28:31.509075] step 3 repair variables in time 0.5291659962385893
+[2025-08-20 11:28:31.509228] step 3 repair variables in solving time 0.516266
+[2025-08-20 11:28:31.509271] No improvement. Adjusted neighborhood_size: 104, greedy: True
+[2025-08-20 11:28:31.509307] Problem instance_1: Finished LNS step 3: obj_val = 182.0 in iteration time 6.367421133443713
+[2025-08-20 11:28:31.509344] Problem instance_1: start solve step: 4
+[2025-08-20 11:28:37.207508] num of variables selected by ML: 106 in time 5.687678640708327
+[2025-08-20 11:28:37.281217] Solving sub MIP ...
+[2025-08-20 11:28:37.838240] step 4 repair variables in time 0.5566558800637722
+[2025-08-20 11:28:37.838397] step 4 repair variables in solving time 0.543661
+[2025-08-20 11:28:37.838437] No improvement. Adjusted neighborhood_size: 106, greedy: True
+[2025-08-20 11:28:37.838474] Problem instance_1: Finished LNS step 4: obj_val = 182.0 in iteration time 6.32909857109189
+[2025-08-20 11:28:37.838506] Problem instance_1: start solve step: 5
+[2025-08-20 11:28:43.769708] num of variables selected by ML: 108 in time 5.9181179869920015
+[2025-08-20 11:28:43.849809] Solving sub MIP ...
+[2025-08-20 11:28:44.536869] step 5 repair variables in time 0.686726639047265
+[2025-08-20 11:28:44.537026] step 5 repair variables in solving time 0.673565
+[2025-08-20 11:28:44.537068] No improvement. Adjusted neighborhood_size: 108, greedy: True
+[2025-08-20 11:28:44.537104] Problem instance_1: Finished LNS step 5: obj_val = 182.0 in iteration time 6.698566937819123
+[2025-08-20 11:28:44.537148] Problem instance_1: start solve step: 6
+[2025-08-20 11:28:50.782498] num of variables selected by ML: 110 in time 6.2339444514364
+[2025-08-20 11:28:50.860624] Solving sub MIP ...
+[2025-08-20 11:28:51.743770] step 6 repair variables in time 0.8828216530382633
+[2025-08-20 11:28:51.743933] step 6 repair variables in solving time 0.8694529999999999
+[2025-08-20 11:28:51.746903] Problem instance_1: Finished LNS step 6: obj_val = 179.0 in iteration time 7.209720008075237
+[2025-08-20 11:28:51.746984] Problem instance_1: start solve step: 7
+[2025-08-20 11:28:57.984799] num of variables selected by ML: 110 in time 6.22754162363708
+[2025-08-20 11:28:58.064389] Solving sub MIP ...
+[2025-08-20 11:28:58.653259] step 7 repair variables in time 0.5884826444089413
+[2025-08-20 11:28:58.653428] step 7 repair variables in solving time 0.574108
+[2025-08-20 11:28:58.653474] No improvement. Adjusted neighborhood_size: 110, greedy: True
+[2025-08-20 11:28:58.653515] Problem instance_1: Finished LNS step 7: obj_val = 179.0 in iteration time 6.906495807692409
+[2025-08-20 11:28:58.653554] Problem instance_1: start solve step: 8
+[2025-08-20 11:29:04.918893] num of variables selected by ML: 112 in time 6.2548397202044725
+[2025-08-20 11:29:04.990914] Solving sub MIP ...
+[2025-08-20 11:29:05.660905] step 8 repair variables in time 0.669653283432126
+[2025-08-20 11:29:05.661067] step 8 repair variables in solving time 0.655655
+[2025-08-20 11:29:05.661113] No improvement. Adjusted neighborhood_size: 112, greedy: True
+[2025-08-20 11:29:05.661155] Problem instance_1: Finished LNS step 8: obj_val = 179.0 in iteration time 7.007565535604954
+[2025-08-20 11:29:05.661194] Problem instance_1: start solve step: 9
+[2025-08-20 11:29:11.576205] num of variables selected by ML: 114 in time 5.9051916263997555
+[2025-08-20 11:29:11.655479] Solving sub MIP ...
+[2025-08-20 11:29:12.575438] step 9 repair variables in time 0.9194901455193758
+[2025-08-20 11:29:12.575617] step 9 repair variables in solving time 0.904696
+[2025-08-20 11:29:12.575666] No improvement. Adjusted neighborhood_size: 114, greedy: True
+[2025-08-20 11:29:12.575716] Problem instance_1: Finished LNS step 9: obj_val = 179.0 in iteration time 6.914489144459367
+[2025-08-20 11:29:12.575748] Problem instance_1: start solve step: 10
+[2025-08-20 11:29:18.365973] num of variables selected by ML: 116 in time 5.779358386993408
+[2025-08-20 11:29:18.445631] Solving sub MIP ...
+[2025-08-20 11:29:19.376005] step 10 repair variables in time 0.9300931002944708
+[2025-08-20 11:29:19.376155] step 10 repair variables in solving time 0.9151769999999999
+[2025-08-20 11:29:19.376202] No improvement. Adjusted neighborhood_size: 116, greedy: True
+[2025-08-20 11:29:19.376263] Problem instance_1: Finished LNS step 10: obj_val = 179.0 in iteration time 6.8004820961505175
+[2025-08-20 11:29:19.376306] Problem instance_1: start solve step: 11
+[2025-08-20 11:29:25.775124] num of variables selected by ML: 118 in time 6.388392189517617
+[2025-08-20 11:29:25.851687] Solving sub MIP ...
+[2025-08-20 11:29:27.016230] step 11 repair variables in time 1.1642850656062365
+[2025-08-20 11:29:27.016398] step 11 repair variables in solving time 1.150606
+[2025-08-20 11:29:27.019494] Problem instance_1: Finished LNS step 11: obj_val = 178.0 in iteration time 7.643145747482777
+[2025-08-20 11:29:27.019580] Problem instance_1: start solve step: 12
+[2025-08-20 11:29:33.408015] num of variables selected by ML: 118 in time 6.377227628603578
+[2025-08-20 11:29:33.526793] Solving sub MIP ...
+[2025-08-20 11:29:34.889463] step 12 repair variables in time 1.3622849360108376
+[2025-08-20 11:29:34.889623] step 12 repair variables in solving time 1.343295
+[2025-08-20 11:29:34.889682] No improvement. Adjusted neighborhood_size: 118, greedy: True
+[2025-08-20 11:29:34.889722] Problem instance_1: Finished LNS step 12: obj_val = 178.0 in iteration time 7.870103167369962
+[2025-08-20 11:29:34.889758] Problem instance_1: start solve step: 13
+[2025-08-20 11:29:40.976139] num of variables selected by ML: 120 in time 6.07540426030755
+[2025-08-20 11:29:41.076494] Solving sub MIP ...
+[2025-08-20 11:29:43.086947] step 13 repair variables in time 2.0101179592311382
+[2025-08-20 11:29:43.087164] step 13 repair variables in solving time 1.996027
+[2025-08-20 11:29:43.090606] Problem instance_1: Finished LNS step 13: obj_val = 177.0 in iteration time 8.20080984570086
+[2025-08-20 11:29:43.090716] Problem instance_1: start solve step: 14
+[2025-08-20 11:29:49.400259] num of variables selected by ML: 120 in time 6.298032600432634
+[2025-08-20 11:29:49.491524] Solving sub MIP ...
+[2025-08-20 11:29:51.542179] step 14 repair variables in time 2.050246551632881
+[2025-08-20 11:29:51.542340] step 14 repair variables in solving time 2.034066
+[2025-08-20 11:29:51.542389] No improvement. Adjusted neighborhood_size: 120, greedy: True
+[2025-08-20 11:29:51.542431] Problem instance_1: Finished LNS step 14: obj_val = 177.0 in iteration time 8.45168013498187
+[2025-08-20 11:29:51.542467] Problem instance_1: start solve step: 15
+[2025-08-20 11:29:57.768217] num of variables selected by ML: 122 in time 6.2146878726780415
+[2025-08-20 11:29:57.856398] Solving sub MIP ...
+[2025-08-20 11:29:59.260462] step 15 repair variables in time 1.403692888095975
+[2025-08-20 11:29:59.260620] step 15 repair variables in solving time 1.388851
+[2025-08-20 11:29:59.263631] Problem instance_1: Finished LNS step 15: obj_val = 174.0 in iteration time 7.721124559640884
+[2025-08-20 11:29:59.263731] Problem instance_1: start solve step: 16
+[2025-08-20 11:30:05.878044] num of variables selected by ML: 122 in time 6.601949343457818
+[2025-08-20 11:30:05.966773] Solving sub MIP ...
+[2025-08-20 11:30:07.377062] step 16 repair variables in time 1.4099103137850761
+[2025-08-20 11:30:07.377224] step 16 repair variables in solving time 1.3955980000000001
+[2025-08-20 11:30:07.377266] No improvement. Adjusted neighborhood_size: 122, greedy: True
+[2025-08-20 11:30:07.377305] Problem instance_1: Finished LNS step 16: obj_val = 174.0 in iteration time 8.113539384678006
+[2025-08-20 11:30:07.377339] Problem instance_1: start solve step: 17
+[2025-08-20 11:30:13.658859] num of variables selected by ML: 124 in time 6.268345884978771
+[2025-08-20 11:30:13.747402] Solving sub MIP ...
+[2025-08-20 11:30:16.651824] step 17 repair variables in time 2.9040032997727394
+[2025-08-20 11:30:16.651999] step 17 repair variables in solving time 2.888867
+[2025-08-20 11:30:16.652040] No improvement. Adjusted neighborhood_size: 124, greedy: True
+[2025-08-20 11:30:16.652077] Problem instance_1: Finished LNS step 17: obj_val = 174.0 in iteration time 9.274707624688745
+[2025-08-20 11:30:16.652110] Problem instance_1: start solve step: 18
+[2025-08-20 11:30:22.724597] num of variables selected by ML: 126 in time 6.06170074082911
+[2025-08-20 11:30:22.833433] Solving sub MIP ...
+[2025-08-20 11:30:25.581320] step 18 repair variables in time 2.747593279927969
+[2025-08-20 11:30:25.581499] step 18 repair variables in solving time 2.732447
+[2025-08-20 11:30:25.581559] No improvement. Adjusted neighborhood_size: 126, greedy: True
+[2025-08-20 11:30:25.581602] Problem instance_1: Finished LNS step 18: obj_val = 174.0 in iteration time 8.92946002818644
+[2025-08-20 11:30:25.581644] Problem instance_1: start solve step: 19
+[2025-08-20 11:30:31.652134] num of variables selected by ML: 129 in time 6.060246480628848
+[2025-08-20 11:30:31.733536] Solving sub MIP ...
+[2025-08-20 11:30:36.044873] step 19 repair variables in time 4.310944011434913
+[2025-08-20 11:30:36.045043] step 19 repair variables in solving time 4.29712
+[2025-08-20 11:30:36.045093] No improvement. Adjusted neighborhood_size: 129, greedy: True
+[2025-08-20 11:30:36.045135] Problem instance_1: Finished LNS step 19: obj_val = 174.0 in iteration time 10.463456328958273
+[2025-08-20 11:30:36.045173] Problem instance_1: start solve step: 20
+[2025-08-20 11:30:42.174097] num of variables selected by ML: 132 in time 6.117909055203199
+[2025-08-20 11:30:42.263253] Solving sub MIP ...
+[2025-08-20 11:30:52.588324] step 20 repair variables in time 10.324653703719378
+[2025-08-20 11:30:52.588488] step 20 repair variables in solving time 10.310521
+[2025-08-20 11:30:52.588543] No improvement. Adjusted neighborhood_size: 132, greedy: True
+[2025-08-20 11:30:52.588580] Problem instance_1: Finished LNS step 20: obj_val = 174.0 in iteration time 16.54337216168642
+[2025-08-20 11:30:52.588694] Problem instance_1: start solve step: 21
+[2025-08-20 11:30:58.613978] num of variables selected by ML: 135 in time 6.014648856595159
+[2025-08-20 11:30:58.698348] Solving sub MIP ...
+[2025-08-20 11:31:11.343425] step 21 repair variables in time 12.644680058583617
+[2025-08-20 11:31:11.343663] step 21 repair variables in solving time 12.629926
+[2025-08-20 11:31:11.343867] No improvement. Adjusted neighborhood_size: 135, greedy: True
+[2025-08-20 11:31:11.343916] Problem instance_1: Finished LNS step 21: obj_val = 174.0 in iteration time 18.75518711656332
+[2025-08-20 11:31:11.343954] Problem instance_1: start solve step: 22
+[2025-08-20 11:31:17.521863] num of variables selected by ML: 138 in time 6.167055506259203
+[2025-08-20 11:31:17.611926] Solving sub MIP ...
+[2025-08-20 11:32:01.030382] step 22 repair variables in time 43.41806559637189
+[2025-08-20 11:32:01.030571] step 22 repair variables in solving time 43.402234
+[2025-08-20 11:32:01.030625] No improvement. Adjusted neighborhood_size: 138, greedy: True
+[2025-08-20 11:32:01.030669] Problem instance_1: Finished LNS step 22: obj_val = 174.0 in iteration time 49.686681136488914
+[2025-08-20 11:32:01.030707] Problem instance_1: start solve step: 23
+[2025-08-20 11:32:07.361569] num of variables selected by ML: 141 in time 6.320382399484515
+[2025-08-20 11:32:07.463692] Solving sub MIP ...
+[2025-08-20 11:33:23.363242] step 23 repair variables in time 75.89911014772952
+[2025-08-20 11:33:23.363509] step 23 repair variables in solving time 75.883052
+[2025-08-20 11:33:23.363567] No improvement. Adjusted neighborhood_size: 141, greedy: True
+[2025-08-20 11:33:23.363620] Problem instance_1: Finished LNS step 23: obj_val = 174.0 in iteration time 82.33287828415632
+[2025-08-20 11:33:23.363664] Problem instance_1: start solve step: 24
+[2025-08-20 11:33:29.688945] num of variables selected by ML: 144 in time 6.3142666183412075
+[2025-08-20 11:33:29.818809] Solving sub MIP ...
+[2025-08-20 11:35:29.836364] step 24 repair variables in time 120.01711769215763
+[2025-08-20 11:35:29.836634] step 24 repair variables in solving time 120.000133
+[2025-08-20 11:35:29.836687] No improvement. Adjusted neighborhood_size: 144, greedy: True
+[2025-08-20 11:35:29.836741] Problem instance_1: Finished LNS step 24: obj_val = 174.0 in iteration time 126.47304173186421
+[2025-08-20 11:35:29.836794] Problem instance_1: initial solution obj = 185.99999999999977, found in time 10.02s
+[2025-08-20 11:35:29.836959] Problem instance_1: best primal bound 185.99999999999977, found at time 10.02s, total time 328.07s
+[2025-08-20 11:35:29.837057] type: done, episode: 0, instance: /workspace/data/instances/lns_CL/setcover/small_test/instance_1.lp, seed: 2357136044, time: 815.680446960032, time_points: [10.017537485808134, 16.893517153337598, 23.451006120070815, 29.854083282873034, 36.22150441631675, 42.55060298740864, 49.24916992522776, 56.458889933303, 63.36538574099541, 70.37295127660036, 77.28744042105973, 84.08792251721025, 91.73106826469302, 99.60117143206298, 107.80198127776384, 116.25366141274571, 123.9747859723866, 132.0883253570646, 141.36303298175335, 150.2924930099398, 160.75594933889806, 177.29932150058448, 196.0545086171478, 245.74118975363672, 328.07406803779304], primal_bound: [185.99999999999977, 182.0, 182.0, 182.0, 182.0, 182.0, 182.0, 179.0, 179.0, 179.0, 179.0, 179.0, 178.0, 178.0, 177.0, 177.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0, 174.0]

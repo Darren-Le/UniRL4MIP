@@ -1,0 +1,1 @@
+torch.tensor(-1.0, dtype=torch.float, device='cpu') * inputs[:,23] + torch.tensor(7.0, dtype=torch.float, device='cpu') * inputs[:,36] + torch.tensor(-1.0, dtype=torch.float, device='cpu') * inputs[:,52] + torch.tensor(5.0, dtype=torch.float, device='cpu') * inputs[:,56] + inputs[:,71]

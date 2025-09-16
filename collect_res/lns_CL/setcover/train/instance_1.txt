@@ -1,0 +1,5 @@
+[2025-08-20 08:28:20.892044] Num of integer variables: 4000
+[2025-08-20 08:28:23.111856] initial solution obj = 3299.0, found in time 2.2187071200460196
+[2025-08-20 08:28:23.113245] Start LNS iteration ...
+[2025-08-20 08:28:23.113340] Solving steps limit: 30
+[2025-08-20 08:28:23.113387] Neighborhood size: 3000

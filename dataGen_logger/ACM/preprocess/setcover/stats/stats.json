@@ -1,0 +1,14 @@
+{
+  "rhs_type": "int",
+  "rhs_min": -1.0,
+  "rhs_max": -1.0,
+  "obj_type": "int",
+  "obj_min": 1.0,
+  "obj_max": 100.0,
+  "coef_type": "int",
+  "coef_min": -1.0,
+  "coef_max": -1.0,
+  "coef_dens": 0.05,
+  "cons_degree_min": 30,
+  "cons_degree_max": 76
+}
